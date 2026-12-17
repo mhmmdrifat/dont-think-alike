@@ -1,0 +1,1503 @@
+{
+  "Apa makanan yang biasanya ada di kulkas rumah?": [
+    [
+      "telur",
+      "egg"
+    ],
+    [
+      "wortel",
+      "carrot"
+    ],
+    [
+      "ayam",
+      "chicken"
+    ],
+    [
+      "es batu",
+      "ice cubes"
+    ]
+  ],
+  "Kalau makan di warteg, lauk apa yang kamu tunjuk duluan?": [
+    [
+      "ayam goreng",
+      "fried chicken"
+    ],
+    [
+      "telur dadar",
+      "omelette",
+      "omelet"
+    ],
+    [
+      "ikan goreng",
+      "fried fish"
+    ]
+  ],
+  "Topping martabak manis apa yang paling cepat habis?": [
+    [
+      "keju",
+      "grated cheese"
+    ],
+    [
+      "pisang",
+      "banana"
+    ],
+    [
+      "wijen",
+      "sesame seed"
+    ]
+  ],
+  "Gorengan apa yang paling enak dimakan pakai cabai rawit?": [
+    [
+      "pastel goreng"
+    ],
+    [
+      "jamur crispy"
+    ],
+    [
+      "batagor"
+    ],
+    [
+      "bola ubi"
+    ]
+  ],
+  "Lagi hujan, kamu pesan makanan berkuah apa?": [
+    [
+      "soto ayam"
+    ],
+    [
+      "sup ikan",
+      "fish soup"
+    ],
+    [
+      "bubur manado",
+      "tinutuan"
+    ]
+  ],
+  "Lagi beli es di depan sekolah, pilih apa?": [
+    [
+      "es mangga",
+      "mango ice"
+    ],
+    [
+      "es melon"
+    ],
+    [
+      "es susu stroberi"
+    ],
+    [
+      "es marjan"
+    ]
+  ],
+  "Mi instan jadi lebih enak kalau ditambah apa?": [
+    [
+      "telur",
+      "egg"
+    ],
+    [
+      "daun bawang",
+      "scallion",
+      "spring onion"
+    ],
+    [
+      "sosis",
+      "sausage"
+    ],
+    [
+      "jagung",
+      "corn"
+    ]
+  ],
+  "Jajanan apa yang enak ditungguin sambil lihat abangnya masak?": [
+    [
+      "otak otak bakar"
+    ],
+    [
+      "putu bambu",
+      "kue putu"
+    ],
+    [
+      "ayam crispy"
+    ]
+  ],
+  "Kalau mau sarapan sebelum berangkat, biasanya beli apa?": [
+    [
+      "bubur ayam",
+      "chicken porridge"
+    ],
+    [
+      "roti",
+      "bread"
+    ],
+    [
+      "telur rebus",
+      "boiled egg"
+    ]
+  ],
+  "Bumbu apa yang sering diminta ekstra pas beli bakso?": [
+    [
+      "bawang goreng",
+      "fried shallots"
+    ],
+    [
+      "cuka",
+      "vinegar"
+    ],
+    [
+      "merica",
+      "pepper"
+    ]
+  ],
+  "Apa yang selalu kamu cek sudah dibawa sebelum keluar rumah?": [
+    [
+      "HP",
+      "cellphone",
+      "smartphone"
+    ],
+    [
+      "dompet",
+      "wallet"
+    ],
+    [
+      "kunci",
+      "keys"
+    ],
+    [
+      "kartu akses",
+      "access card"
+    ]
+  ],
+  "Biasanya mampir ke minimarket buat beli apa?": [
+    [
+      "air mineral",
+      "mineral water"
+    ],
+    [
+      "roti",
+      "bread"
+    ],
+    [
+      "es krim",
+      "ice cream"
+    ],
+    [
+      "mi instan",
+      "instant noodles"
+    ]
+  ],
+  "Pas listrik dari PLN padam, apa yang kamu cari dulu?": [
+    [
+      "senter",
+      "flashlight",
+      "torch"
+    ],
+    [
+      "lilin",
+      "candle"
+    ],
+    [
+      "power bank",
+      "portable charger"
+    ]
+  ],
+  "Apa yang biasa dibawa kalau Jakarta kelihatan mau hujan?": [
+    [
+      "payung lipat",
+      "folding umbrella"
+    ],
+    [
+      "jas hujan",
+      "rain jacket"
+    ],
+    [
+      "sandal",
+      "flip flops"
+    ],
+    [
+      "penutup tas",
+      "rain cover"
+    ]
+  ],
+  "Lagi antre lama di minimarket, kamu ngapain?": [
+    [
+      "cek jam",
+      "check the time"
+    ],
+    [
+      "denger musik",
+      "listen to music"
+    ],
+    [
+      "baca chat",
+      "read messages"
+    ]
+  ],
+  "Apa yang suka ketinggalan di jok motor?": [
+    [
+      "helm",
+      "helmet"
+    ],
+    [
+      "jaket",
+      "jacket"
+    ],
+    [
+      "sarung tangan",
+      "gloves"
+    ],
+    [
+      "bon belanja",
+      "receipt"
+    ]
+  ],
+  "Apa yang kamu isi ulang di konter dekat rumah?": [
+    [
+      "pulsa",
+      "mobile credit"
+    ],
+    [
+      "paket data",
+      "mobile data"
+    ],
+    [
+      "token listrik",
+      "prepaid electricity"
+    ]
+  ],
+  "Apa yang biasa ditaruh di dekat sandal depan rumah?": [
+    [
+      "keset",
+      "doormat"
+    ],
+    [
+      "rak sepatu",
+      "shoe rack"
+    ],
+    [
+      "sapu",
+      "broom"
+    ]
+  ],
+  "Apa bunyi yang bikin orang refleks nengok ke pagar?": [
+    [
+      "bel",
+      "doorbell"
+    ],
+    [
+      "klakson",
+      "horn"
+    ],
+    [
+      "pagar berderit",
+      "gate creaking"
+    ]
+  ],
+  "Biasanya apa yang kamu foto biar gampang ingat nanti?": [
+    [
+      "struk",
+      "receipt"
+    ],
+    [
+      "jadwal",
+      "schedule"
+    ],
+    [
+      "lokasi parkir",
+      "parking spot"
+    ],
+    [
+      "daftar belanja",
+      "shopping list"
+    ]
+  ],
+  "Apa yang paling sering dibawa buat bekal mudik?": [
+    [
+      "air minum",
+      "drinking water"
+    ],
+    [
+      "kurma",
+      "dates"
+    ],
+    [
+      "telur rebus",
+      "boiled egg"
+    ],
+    [
+      "roti",
+      "bread"
+    ]
+  ],
+  "Di jalan kampung pas 17 Agustus, kamu lihat apa?": [
+    [
+      "bendera",
+      "flag"
+    ],
+    [
+      "balon",
+      "balloons"
+    ],
+    [
+      "panggung",
+      "stage"
+    ],
+    [
+      "spanduk",
+      "banner"
+    ]
+  ],
+  "Apa yang sering dijadikan oleh-oleh dari luar kota?": [
+    [
+      "kue lapis",
+      "layer cake"
+    ],
+    [
+      "lapis legit"
+    ],
+    [
+      "brem"
+    ],
+    [
+      "kacang disco"
+    ]
+  ],
+  "Apa yang sering kelihatan di depan rumah pas Lebaran?": [
+    [
+      "sandal",
+      "sandals"
+    ],
+    [
+      "tenda",
+      "tent"
+    ],
+    [
+      "kursi",
+      "chairs"
+    ]
+  ],
+  "Apa yang paling sering dicari di pasar pagi?": [
+    [
+      "sayur",
+      "vegetables"
+    ],
+    [
+      "ikan",
+      "fish"
+    ],
+    [
+      "buah",
+      "fruit"
+    ],
+    [
+      "bumbu",
+      "spices"
+    ]
+  ],
+  "Kalau kondangan siang, baju apa yang kamu pakai?": [
+    [
+      "blus",
+      "blouse"
+    ],
+    [
+      "kemeja",
+      "shirt"
+    ],
+    [
+      "gamis",
+      "long dress"
+    ]
+  ],
+  "Lomba apa yang bikin orang paling heboh pas 17 Agustus?": [
+    [
+      "tarik tambang",
+      "tug of war"
+    ],
+    [
+      "balap karung",
+      "sack race"
+    ],
+    [
+      "makan kerupuk",
+      "cracker eating contest"
+    ]
+  ],
+  "Apa yang biasa dijual di warung dekat gang selain makanan?": [
+    [
+      "sabun",
+      "soap"
+    ],
+    [
+      "deterjen",
+      "laundry detergent"
+    ],
+    [
+      "pembalut",
+      "sanitary pads"
+    ]
+  ],
+  "Kendaraan umum apa yang sering ngetem?": [
+    [
+      "taksi",
+      "taxi"
+    ],
+    [
+      "bus",
+      "bus kota"
+    ],
+    [
+      "ojek",
+      "Motorcycle taxi"
+    ]
+  ],
+  "Apa yang sering disiapkan warga buat kerja bakti?": [
+    [
+      "sapu",
+      "broom"
+    ],
+    [
+      "cangkul",
+      "hoe"
+    ],
+    [
+      "sekop",
+      "shovel"
+    ],
+    [
+      "sarung tangan",
+      "gloves"
+    ]
+  ],
+  "Kalau pulpen di meja kantor hilang, kamu biasanya pinjam ke siapa?": [
+    [
+      "admin",
+      "administrator"
+    ],
+    [
+      "resepsionis",
+      "receptionist"
+    ],
+    [
+      "atasan",
+      "manager"
+    ]
+  ],
+  "Teman kantor bilang telat karena apa?": [
+    [
+      "macet",
+      "traffic jam"
+    ],
+    [
+      "ban bocor",
+      "flat tire"
+    ],
+    [
+      "bangun kesiangan",
+      "overslept"
+    ]
+  ],
+  "Apa yang biasa dicari di pantry kantor?": [
+    [
+      "kopi",
+      "coffee"
+    ],
+    [
+      "gula",
+      "sugar"
+    ],
+    [
+      "gelas",
+      "drinking glass"
+    ],
+    [
+      "sendok",
+      "spoon"
+    ]
+  ],
+  "Satu kata apa yang sering muncul di grup WA kantor?": [
+    [
+      "tolong",
+      "please"
+    ],
+    [
+      "makasih",
+      "thanks"
+    ],
+    [
+      "urgent",
+      "genting"
+    ]
+  ],
+  "Kenapa orang di rapat online suka matiin kamera?": [
+    [
+      "sinyal jelek",
+      "poor connection"
+    ],
+    [
+      "hemat kuota",
+      "save data"
+    ],
+    [
+      "kamera rusak",
+      "broken camera"
+    ]
+  ],
+  "Apa yang sering ada di meja rapat selain laptop?": [
+    [
+      "pulpen",
+      "pen"
+    ],
+    [
+      "kertas",
+      "paper"
+    ],
+    [
+      "buku catatan",
+      "notebook"
+    ],
+    [
+      "proyektor",
+      "projector"
+    ]
+  ],
+  "Kalau rapat batal, kamu biasanya langsung ngapain?": [
+    [
+      "lanjut kerja",
+      "resume work"
+    ],
+    [
+      "istirahat",
+      "take a break"
+    ],
+    [
+      "ngopi",
+      "grab coffee"
+    ]
+  ],
+  "Apa yang sering dibawa balik dari makan siang di luar?": [
+    [
+      "es teh",
+      "iced tea"
+    ],
+    [
+      "jus",
+      "juice"
+    ],
+    [
+      "buah",
+      "fruit"
+    ],
+    [
+      "bon",
+      "receipt"
+    ]
+  ],
+  "Pas printer macet, apa yang biasa dicoba dulu?": [
+    [
+      "cek kabel",
+      "check the cable"
+    ],
+    [
+      "nyalakan ulang",
+      "restart"
+    ],
+    [
+      "tarik kertas",
+      "remove the jammed paper"
+    ]
+  ],
+  "Barang apa yang sering dititip beli kalau ada yang ke minimarket?": [
+    [
+      "tisu",
+      "tissues"
+    ],
+    [
+      "permen",
+      "candy"
+    ],
+    [
+      "biskuit",
+      "biscuits"
+    ]
+  ],
+  "Benda apa yang suka diajak ngomong pas ngadat?": [
+    [
+      "motor",
+      "motorbike"
+    ],
+    [
+      "mesin cuci",
+      "washing machine"
+    ],
+    [
+      "kipas angin",
+      "fan"
+    ]
+  ],
+  "Pas ketiduran di grup video call, alasanmu apa?": [
+    [
+      "lembur",
+      "working overtime"
+    ],
+    [
+      "ketiduran habis sahur"
+    ],
+    [
+      "lagi dengerin sambil merem"
+    ]
+  ],
+  "Benda apa di warung yang bisa jadi mikrofon dadakan?": [
+    [
+      "sendok",
+      "spoon"
+    ],
+    [
+      "sapu",
+      "broom"
+    ],
+    [
+      "botol",
+      "bottle"
+    ],
+    [
+      "centong",
+      "ladle"
+    ]
+  ],
+  "Apa yang kamu lakukan habis melambaikan tangan ke ojol yang salah?": [
+    [
+      "senyum",
+      "smile"
+    ],
+    [
+      "minta maaf",
+      "apologize"
+    ],
+    [
+      "balik badan",
+      "turn around"
+    ]
+  ],
+  "Bunyi pedagang keliling mana yang gampang kamu tirukan?": [
+    [
+      "es tong tong"
+    ],
+    [
+      "cuanki"
+    ],
+    [
+      "odading"
+    ],
+    [
+      "putu"
+    ]
+  ],
+  "Di mana kaus kaki sebelah bisa nyasar pas ngekos?": [
+    [
+      "kolong kasur",
+      "under the bed"
+    ],
+    [
+      "kamar mandi",
+      "bathroom"
+    ],
+    [
+      "laci",
+      "drawer"
+    ]
+  ],
+  "Benda apa di hajatan yang paling lucu dijadiin topi?": [
+    [
+      "piring kertas",
+      "paper plate"
+    ],
+    [
+      "serbet",
+      "napkin"
+    ],
+    [
+      "mangkuk",
+      "bowl"
+    ]
+  ],
+  "Barang apa yang bikin kamu heboh kalau jatuh ke got?": [
+    [
+      "dompet",
+      "wallet"
+    ],
+    [
+      "kunci motor",
+      "motorcycle keys"
+    ],
+    [
+      "kacamata",
+      "glasses"
+    ],
+    [
+      "cincin",
+      "ring"
+    ]
+  ],
+  "Alasan ngaco apa yang bisa dipakai kalau sandal ketuker?": [
+    [
+      "salah lihat ukuran"
+    ],
+    [
+      "dikira sandal masjid"
+    ],
+    [
+      "dikerjain adik"
+    ]
+  ],
+  "Apa yang diam-diam kamu lakukan kalau sendirian di lift mal?": [
+    [
+      "nyanyi",
+      "sing"
+    ],
+    [
+      "joget",
+      "dance"
+    ],
+    [
+      "bersiul",
+      "whistle"
+    ]
+  ],
+  "Apa yang sering nyempil di bawah kasur anak kos?": [
+    [
+      "debu",
+      "dust"
+    ],
+    [
+      "kardus",
+      "cardboard box"
+    ],
+    [
+      "kaus kaki",
+      "socks"
+    ]
+  ],
+  "Di dapur kos, barang apa yang paling sering dipinjam?": [
+    [
+      "panci",
+      "pot"
+    ],
+    [
+      "pisau",
+      "knife"
+    ],
+    [
+      "wajan",
+      "frying pan"
+    ],
+    [
+      "talenan",
+      "cutting board"
+    ]
+  ],
+  "Apa yang biasanya digantung di kamar mandi rumah?": [
+    [
+      "handuk",
+      "towel"
+    ],
+    [
+      "gayung",
+      "water dipper"
+    ],
+    [
+      "sikat gigi",
+      "toothbrush"
+    ]
+  ],
+  "Kalau jemuran belum kering dan mau hujan, dipindah ke mana?": [
+    [
+      "bawah kanopi",
+      "under the awning"
+    ],
+    [
+      "garasi",
+      "garage"
+    ],
+    [
+      "kamar",
+      "bedroom"
+    ]
+  ],
+  "Pekerjaan rumah apa yang suka ditunda sampai akhir pekan?": [
+    [
+      "nyetrika",
+      "ironing"
+    ],
+    [
+      "cuci baju",
+      "do the laundry"
+    ],
+    [
+      "pel lantai",
+      "mop the floor"
+    ]
+  ],
+  "Apa yang biasa disimpan di toples bekas kue Lebaran?": [
+    [
+      "kancing",
+      "buttons"
+    ],
+    [
+      "gula",
+      "sugar"
+    ],
+    [
+      "uang receh",
+      "loose change"
+    ]
+  ],
+  "Apa yang biasa ditaruh di meja makan selain piring?": [
+    [
+      "tisu",
+      "tissues"
+    ],
+    [
+      "gelas",
+      "drinking glass"
+    ],
+    [
+      "tudung saji",
+      "food cover"
+    ]
+  ],
+  "Apa yang biasa dititipkan di pagar saat rumah kosong?": [
+    [
+      "paket",
+      "parcel"
+    ],
+    [
+      "surat",
+      "letter"
+    ],
+    [
+      "koran",
+      "newspaper"
+    ]
+  ],
+  "Apa yang orang cari dulu kalau token listrik mulai bunyi?": [
+    [
+      "nomor meter",
+      "meter number"
+    ],
+    [
+      "kode token",
+      "token code"
+    ],
+    [
+      "dompet",
+      "wallet"
+    ]
+  ],
+  "Kalau denger tukang sayur lewat, apa yang mau dibeli?": [
+    [
+      "bayam",
+      "spinach"
+    ],
+    [
+      "wortel",
+      "carrots"
+    ],
+    [
+      "kentang",
+      "potatoes"
+    ],
+    [
+      "tomat",
+      "tomatoes"
+    ]
+  ],
+  "Di pos ronda ada kartu remi, main apa?": [
+    [
+      "perang kartu",
+      "war"
+    ],
+    [
+      "texas hold em",
+      "texas holdem"
+    ],
+    [
+      "kartu setan",
+      "old maid"
+    ]
+  ],
+  "Hadiah lomba kecil di RT biasanya apa?": [
+    [
+      "payung",
+      "umbrella"
+    ],
+    [
+      "handuk",
+      "towel"
+    ],
+    [
+      "buku tulis",
+      "notebook"
+    ]
+  ],
+  "Main apa kalau cuma ada kertas sama pulpen?": [
+    [
+      "tic tac toe",
+      "noughts and crosses"
+    ],
+    [
+      "teka teki silang",
+      "crossword"
+    ],
+    [
+      "tebak gambar",
+      "draw and guess"
+    ]
+  ],
+  "Biar bisa minta ulang pas kalah, biasanya bilang apa?": [
+    [
+      "best of three"
+    ],
+    [
+      "kasih satu ronde lagi"
+    ],
+    [
+      "tadi nge lag"
+    ],
+    [
+      "boleh ulang"
+    ]
+  ],
+  "Main apa yang cukup pakai tangan sambil nunggu pesanan?": [
+    [
+      "adu panco",
+      "arm wrestling"
+    ],
+    [
+      "adu jempol",
+      "thumb wrestling"
+    ],
+    [
+      "suit",
+      "rock paper scissors"
+    ]
+  ],
+  "Warna apa yang kamu rebutin pas pilih pion?": [
+    [
+      "merah",
+      "red"
+    ],
+    [
+      "biru",
+      "blue"
+    ],
+    [
+      "kuning",
+      "yellow"
+    ],
+    [
+      "hijau",
+      "green"
+    ],
+    [
+      "putih",
+      "white"
+    ],
+    [
+      "ungu",
+      "purple"
+    ]
+  ],
+  "Benda apa yang enak buat sasaran lempar di halaman?": [
+    [
+      "botol",
+      "bottle"
+    ],
+    [
+      "ember",
+      "bucket"
+    ],
+    [
+      "kardus",
+      "cardboard box"
+    ],
+    [
+      "kaleng",
+      "can"
+    ]
+  ],
+  "Kalau tim futsalmu menang, kamu teriak apa?": [
+    [
+      "juara",
+      "champions"
+    ],
+    [
+      "menang",
+      "we won"
+    ],
+    [
+      "hore",
+      "hooray"
+    ]
+  ],
+  "Lagi mati lampu di kos, main apa bareng teman?": [
+    [
+      "tebak lagu",
+      "guess the song"
+    ],
+    [
+      "cerita horor",
+      "ghost stories"
+    ],
+    [
+      "tebak suara",
+      "guess the sound"
+    ]
+  ],
+  "Giliran main masih lama, biasanya kamu ngapain?": [
+    [
+      "ngemil",
+      "have a snack"
+    ],
+    [
+      "minum",
+      "have a drink"
+    ],
+    [
+      "ngobrol",
+      "chat"
+    ]
+  ],
+  "Emoji apa yang sering muncul di grup keluarga?": [
+    [
+      "jempol",
+      "thumbs up"
+    ],
+    [
+      "hati",
+      "heart"
+    ],
+    [
+      "ketawa nangis",
+      "tears of joy"
+    ]
+  ],
+  "Kenapa chat WA kadang baru dibalas besoknya?": [
+    [
+      "ketiduran",
+      "fell asleep"
+    ],
+    [
+      "notifikasi mati",
+      "notifications off"
+    ],
+    [
+      "lupa",
+      "forgot"
+    ]
+  ],
+  "Kalau baru kenalan di arisan, biasanya ngobrol soal apa?": [
+    [
+      "cuaca",
+      "weather"
+    ],
+    [
+      "makanan",
+      "food"
+    ],
+    [
+      "kerjaan",
+      "work"
+    ]
+  ],
+  "Barang apa yang suka dipinjam dari teman pas lagi nongkrong?": [
+    [
+      "payung",
+      "umbrella"
+    ],
+    [
+      "helm",
+      "helmet"
+    ],
+    [
+      "tisu",
+      "tissue"
+    ]
+  ],
+  "Apa yang sering difoto duluan sebelum mulai makan bareng?": [
+    [
+      "makanan",
+      "food"
+    ],
+    [
+      "menu",
+      "menu makanan"
+    ],
+    [
+      "minuman",
+      "drinks"
+    ]
+  ],
+  "Kenapa orang suka mute grup WA warga?": [
+    [
+      "gosip",
+      "gossip"
+    ],
+    [
+      "iklan",
+      "ads"
+    ],
+    [
+      "notifikasi ramai",
+      "too many notifications"
+    ]
+  ],
+  "Kalau mau ketemuan dekat stasiun, janjian di mana?": [
+    [
+      "halte",
+      "bus stop"
+    ],
+    [
+      "pintu keluar",
+      "exit"
+    ],
+    [
+      "loket",
+      "ticket office"
+    ]
+  ],
+  "Hadiah apa yang gampang dibeli dadakan buat ulang tahun teman?": [
+    [
+      "bunga",
+      "flowers"
+    ],
+    [
+      "cokelat",
+      "chocolate"
+    ],
+    [
+      "buku",
+      "book"
+    ]
+  ],
+  "Kenapa orang mendadak batal ikut bukber?": [
+    [
+      "hujan",
+      "rain"
+    ],
+    [
+      "sakit",
+      "feeling sick"
+    ],
+    [
+      "acara keluarga",
+      "family event"
+    ],
+    [
+      "lembur",
+      "working late"
+    ]
+  ],
+  "Apa kalimat yang sering dikirim orang yang baru mau berangkat?": [
+    [
+      "otw",
+      "on my way"
+    ],
+    [
+      "bentar ya",
+      "give me a minute"
+    ],
+    [
+      "lagi siap siap",
+      "getting ready"
+    ]
+  ],
+  "Hewan apa yang sering mondar-mandir dekat warung makan?": [
+    [
+      "kucing",
+      "cat"
+    ],
+    [
+      "ayam",
+      "chicken"
+    ],
+    [
+      "lalat",
+      "fly"
+    ],
+    [
+      "anjing",
+      "dog"
+    ]
+  ],
+  "Hewan apa yang sering kelihatan lambat di kebun?": [
+    [
+      "cacing",
+      "worm"
+    ],
+    [
+      "ulat",
+      "caterpillar"
+    ],
+    [
+      "kura kura",
+      "tortoise"
+    ],
+    [
+      "kaki seribu",
+      "millipede"
+    ]
+  ],
+  "Hewan apa yang suka muncul di teras habis hujan?": [
+    [
+      "laron",
+      "winged termite"
+    ],
+    [
+      "kodok",
+      "toad"
+    ],
+    [
+      "semut",
+      "ants"
+    ]
+  ],
+  "Burung apa yang sering terdengar dari sangkar di teras?": [
+    [
+      "kenari",
+      "canary"
+    ],
+    [
+      "parkit",
+      "parakeet"
+    ],
+    [
+      "beo",
+      "myna"
+    ]
+  ],
+  "Hewan apa yang suka merayap di tembok dapur?": [
+    [
+      "cicak",
+      "house gecko"
+    ],
+    [
+      "kecoa",
+      "cockroach"
+    ],
+    [
+      "laba laba",
+      "spider"
+    ],
+    [
+      "semut",
+      "ant"
+    ]
+  ],
+  "Hewan belang apa yang kamu cari dulu di kebun binatang?": [
+    [
+      "harimau",
+      "tiger"
+    ],
+    [
+      "ikan badut",
+      "clownfish"
+    ],
+    [
+      "sigung",
+      "skunk"
+    ]
+  ],
+  "Hewan kecil apa yang biasanya ngumpul dekat lampu teras?": [
+    [
+      "ngengat",
+      "moth"
+    ],
+    [
+      "nyamuk",
+      "mosquito"
+    ],
+    [
+      "capung",
+      "dragonfly"
+    ]
+  ],
+  "Hewan bercapit apa yang bisa kamu pesan di warung seafood?": [
+    [
+      "lobster air tawar",
+      "crayfish"
+    ],
+    [
+      "udang galah",
+      "giant freshwater prawn"
+    ],
+    [
+      "kepiting",
+      "crab"
+    ]
+  ],
+  "Hewan apa yang suka bikin suara malam-malam dekat rumah?": [
+    [
+      "jangkrik",
+      "cricket"
+    ],
+    [
+      "tokek",
+      "tokay gecko"
+    ],
+    [
+      "burung hantu",
+      "owl"
+    ]
+  ],
+  "Hewan apa yang bisa kelihatan kalau jalan di pinggir sawah?": [
+    [
+      "bebek",
+      "duck"
+    ],
+    [
+      "belut",
+      "eel"
+    ],
+    [
+      "kerbau",
+      "water buffalo"
+    ]
+  ],
+  "Kalau bisa teleportasi buat makan siang, kamu mau ke mana?": [
+    [
+      "Singapura",
+      "Singapore"
+    ],
+    [
+      "kuliner Jogja"
+    ],
+    [
+      "makan siang di rumah nenek"
+    ]
+  ],
+  "Kalau kulkas kos bisa ngomong, dia bakal protes soal apa?": [
+    [
+      "embun netes"
+    ],
+    [
+      "nggak pernah dicairin"
+    ],
+    [
+      "pintu susah nutup"
+    ]
+  ],
+  "Kalau kucing warung punya pekerjaan, cocoknya jadi apa?": [
+    [
+      "barista",
+      "peracik kopi"
+    ],
+    [
+      "tukang parkir",
+      "parking attendant"
+    ],
+    [
+      "penjaga gudang",
+      "warehouse guard"
+    ]
+  ],
+  "Pas kena macet, kekuatan super apa yang paling kamu mau?": [
+    [
+      "terbang",
+      "fly"
+    ],
+    [
+      "teleportasi",
+      "teleport"
+    ],
+    [
+      "hentikan waktu",
+      "stop time"
+    ]
+  ],
+  "Kalau rumah punya ruang rahasia, mau kamu isi apa?": [
+    [
+      "buku",
+      "books"
+    ],
+    [
+      "kasur",
+      "mattress"
+    ],
+    [
+      "alat musik",
+      "musical instruments"
+    ]
+  ],
+  "Kalau punya robot di kos, tugas pertamanya apa?": [
+    [
+      "cuci piring",
+      "wash the dishes"
+    ],
+    [
+      "nyapu",
+      "sweep"
+    ],
+    [
+      "buang sampah",
+      "take out the trash"
+    ]
+  ],
+  "Kalau RT bikin hari libur baru, mau merayakan apa?": [
+    [
+      "hari bebas tugas"
+    ],
+    [
+      "hari es teh"
+    ],
+    [
+      "hari bagi bagi makanan"
+    ],
+    [
+      "hari main layangan"
+    ]
+  ],
+  "Kalau klakson motor bisa diganti, kamu mau bunyi apa?": [
+    [
+      "suara bebek",
+      "duck quack"
+    ],
+    [
+      "suara kucing",
+      "cat meow"
+    ],
+    [
+      "lonceng",
+      "bell"
+    ]
+  ],
+  "Kalau mainan masa kecil bisa hidup, kamu pilih yang mana?": [
+    [
+      "layangan",
+      "kite"
+    ],
+    [
+      "gasing",
+      "spinning top"
+    ],
+    [
+      "mobil mainan",
+      "toy car"
+    ]
+  ],
+  "Kalau bayar di warung pakai makanan, kamu mau pakai apa?": [
+    [
+      "pisang",
+      "banana"
+    ],
+    [
+      "telur",
+      "egg"
+    ],
+    [
+      "beras",
+      "rice"
+    ],
+    [
+      "apel",
+      "apple"
+    ]
+  ]
+}

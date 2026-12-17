@@ -1,0 +1,9 @@
+node_modules/
+.env*
+!.env.example
+.runs/
+.DS_Store
+*.log
+secrets/
+*.pem
+*.key

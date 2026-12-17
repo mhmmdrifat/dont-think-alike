@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "Apa makanan yang biasanya ada di kulkas rumah?",
+    "en": "What food is usually in the fridge at home?",
+    "category": "food",
+    "examples": [
+      "telur",
+      "tahu",
+      "tempe",
+      "sayur",
+      "ayam",
+      "buah"
+    ]
+  },
+  {
+    "id": "Kalau makan di warteg, lauk apa yang kamu tunjuk duluan?",
+    "en": "At a warteg food stall, which side dish do you point to first?",
+    "category": "food",
+    "examples": [
+      "ayam goreng",
+      "telur balado",
+      "orek tempe",
+      "perkedel",
+      "ikan tongkol"
+    ]
+  },
+  {
+    "id": "Topping martabak manis apa yang paling cepat habis?",
+    "en": "Which sweet martabak topping runs out first?",
+    "category": "food",
+    "examples": [
+      "cokelat",
+      "keju",
+      "kacang",
+      "pisang",
+      "wijen"
+    ]
+  },
+  {
+    "id": "Gorengan apa yang paling enak dimakan pakai cabai rawit?",
+    "en": "Which fried snack tastes best with a bird's eye chili?",
+    "category": "food",
+    "examples": [
+      "bakwan",
+      "tahu isi",
+      "tempe mendoan",
+      "risol",
+      "cireng"
+    ]
+  },
+  {
+    "id": "Lagi hujan, kamu pesan makanan berkuah apa?",
+    "en": "It's raining. What soupy dish do you order?",
+    "category": "food",
+    "examples": [
+      "bakso",
+      "soto",
+      "seblak",
+      "mi ayam",
+      "rawon"
+    ]
+  },
+  {
+    "id": "Lagi beli es di depan sekolah, pilih apa?",
+    "en": "What iced drink do you buy outside a school?",
+    "category": "food",
+    "examples": [
+      "es teh",
+      "es jeruk",
+      "es cincau",
+      "es kelapa",
+      "es cendol"
+    ]
+  },
+  {
+    "id": "Mi instan jadi lebih enak kalau ditambah apa?",
+    "en": "What makes instant noodles taste better?",
+    "category": "food",
+    "examples": [
+      "telur",
+      "sawi",
+      "sosis",
+      "bakso",
+      "cabai",
+      "keju"
+    ]
+  },
+  {
+    "id": "Jajanan apa yang enak ditungguin sambil lihat abangnya masak?",
+    "en": "Which street snack is fun to watch the vendor make?",
+    "category": "food",
+    "examples": [
+      "telur gulung",
+      "cilok",
+      "kerak telor",
+      "leker",
+      "terang bulan"
+    ]
+  },
+  {
+    "id": "Kalau mau sarapan sebelum berangkat, biasanya beli apa?",
+    "en": "What do you usually buy for breakfast before heading out?",
+    "category": "food",
+    "examples": [
+      "bubur ayam",
+      "nasi uduk",
+      "lontong sayur",
+      "roti",
+      "nasi kuning"
+    ]
+  },
+  {
+    "id": "Bumbu apa yang sering diminta ekstra pas beli bakso?",
+    "en": "Which condiment do people often ask for extra with bakso?",
+    "category": "food",
+    "examples": [
+      "sambal",
+      "kecap",
+      "saus",
+      "cuka",
+      "bawang goreng"
+    ]
+  },
+  {
+    "id": "Apa yang selalu kamu cek sudah dibawa sebelum keluar rumah?",
+    "en": "What do you always check you have before leaving the house?",
+    "category": "everyday",
+    "examples": [
+      "HP",
+      "dompet",
+      "kunci",
+      "tas",
+      "kartu",
+      "masker"
+    ]
+  },
+  {
+    "id": "Biasanya mampir ke minimarket buat beli apa?",
+    "en": "What do you usually stop at a minimarket for?",
+    "category": "everyday",
+    "examples": [
+      "air mineral",
+      "roti",
+      "pulsa",
+      "es krim",
+      "mi instan"
+    ]
+  },
+  {
+    "id": "Pas listrik dari PLN padam, apa yang kamu cari dulu?",
+    "en": "During a power cut, what do you look for first?",
+    "category": "everyday",
+    "examples": [
+      "senter",
+      "lilin",
+      "korek",
+      "HP",
+      "power bank"
+    ]
+  },
+  {
+    "id": "Apa yang biasa dibawa kalau Jakarta kelihatan mau hujan?",
+    "en": "What do people carry when it looks like rain in Jakarta?",
+    "category": "everyday",
+    "examples": [
+      "payung",
+      "jas hujan",
+      "sandal",
+      "plastik",
+      "tas antiair"
+    ]
+  },
+  {
+    "id": "Lagi antre lama di minimarket, kamu ngapain?",
+    "en": "What do you do in a long minimarket queue?",
+    "category": "everyday",
+    "examples": [
+      "main HP",
+      "lihat promo",
+      "baca chat",
+      "ngobrol",
+      "pandang rak"
+    ]
+  },
+  {
+    "id": "Apa yang suka ketinggalan di jok motor?",
+    "en": "What do people often leave on a motorbike seat?",
+    "category": "everyday",
+    "examples": [
+      "helm",
+      "jaket",
+      "sarung tangan",
+      "bon belanja",
+      "kunci"
+    ]
+  },
+  {
+    "id": "Apa yang kamu isi ulang di konter dekat rumah?",
+    "en": "What do you top up at the shop near your home?",
+    "category": "everyday",
+    "examples": [
+      "pulsa",
+      "paket data",
+      "token listrik",
+      "saldo dompet digital",
+      "saldo kartu uang elektronik"
+    ]
+  },
+  {
+    "id": "Apa yang biasa ditaruh di dekat sandal depan rumah?",
+    "en": "What usually sits near the sandals by the front door?",
+    "category": "everyday",
+    "examples": [
+      "keset",
+      "rak sepatu",
+      "payung",
+      "helm",
+      "sapu"
+    ]
+  },
+  {
+    "id": "Apa bunyi yang bikin orang refleks nengok ke pagar?",
+    "en": "What sound makes people instinctively look toward the front gate?",
+    "category": "everyday",
+    "examples": [
+      "klakson",
+      "bel",
+      "azan",
+      "teriakan kurir",
+      "suara tukang sayur"
+    ]
+  },
+  {
+    "id": "Biasanya apa yang kamu foto biar gampang ingat nanti?",
+    "en": "What do you usually photograph so you can remember it later?",
+    "category": "everyday",
+    "examples": [
+      "struk",
+      "plat nomor",
+      "lokasi parkir",
+      "jadwal",
+      "daftar belanja"
+    ]
+  },
+  {
+    "id": "Apa yang paling sering dibawa buat bekal mudik?",
+    "en": "What do people often pack for the trip home for Lebaran?",
+    "category": "indonesia",
+    "examples": [
+      "air minum",
+      "roti",
+      "keripik",
+      "nasi bungkus",
+      "kue kering"
+    ]
+  },
+  {
+    "id": "Di jalan kampung pas 17 Agustus, kamu lihat apa?",
+    "en": "What do you see on neighborhood streets on Indonesian Independence Day?",
+    "category": "indonesia",
+    "examples": [
+      "bendera",
+      "umbul umbul",
+      "gapura",
+      "sepeda hias",
+      "panggung"
+    ]
+  },
+  {
+    "id": "Apa yang sering dijadikan oleh-oleh dari luar kota?",
+    "en": "What do people often bring back as a gift from out of town?",
+    "category": "indonesia",
+    "examples": [
+      "bakpia",
+      "keripik",
+      "bolu",
+      "batik",
+      "sambal"
+    ]
+  },
+  {
+    "id": "Apa yang sering kelihatan di depan rumah pas Lebaran?",
+    "en": "What do you often see in front of homes at Lebaran?",
+    "category": "indonesia",
+    "examples": [
+      "sandal",
+      "mobil",
+      "sajadah",
+      "kursi",
+      "tenda"
+    ]
+  },
+  {
+    "id": "Apa yang paling sering dicari di pasar pagi?",
+    "en": "What do people look for at a morning market?",
+    "category": "indonesia",
+    "examples": [
+      "sayur",
+      "ikan",
+      "ayam",
+      "buah",
+      "bumbu"
+    ]
+  },
+  {
+    "id": "Kalau kondangan siang, baju apa yang kamu pakai?",
+    "en": "What would you wear to a daytime wedding reception?",
+    "category": "indonesia",
+    "examples": [
+      "batik",
+      "kebaya",
+      "gamis",
+      "kemeja",
+      "blus"
+    ]
+  },
+  {
+    "id": "Lomba apa yang bikin orang paling heboh pas 17 Agustus?",
+    "en": "Which Independence Day contest gets people most excited?",
+    "category": "indonesia",
+    "examples": [
+      "panjat pinang",
+      "makan kerupuk",
+      "balap karung",
+      "tarik tambang",
+      "balap kelereng"
+    ]
+  },
+  {
+    "id": "Apa yang biasa dijual di warung dekat gang selain makanan?",
+    "en": "What does a shop at the end of an alley usually sell besides food?",
+    "category": "indonesia",
+    "examples": [
+      "pulsa",
+      "sabun",
+      "tisu",
+      "deterjen",
+      "air galon"
+    ]
+  },
+  {
+    "id": "Kendaraan umum apa yang sering ngetem?",
+    "en": "What type of public transport often waits around for passengers?",
+    "category": "indonesia",
+    "examples": [
+      "angkot",
+      "oplet",
+      "bus",
+      "bajaj",
+      "ojek"
+    ]
+  },
+  {
+    "id": "Apa yang sering disiapkan warga buat kerja bakti?",
+    "en": "What do neighbors usually get ready for a community clean-up?",
+    "category": "indonesia",
+    "examples": [
+      "sapu",
+      "cangkul",
+      "karung",
+      "sekop",
+      "air minum"
+    ]
+  },
+  {
+    "id": "Kalau pulpen di meja kantor hilang, kamu biasanya pinjam ke siapa?",
+    "en": "If your desk pen goes missing, who do you usually borrow one from?",
+    "category": "office",
+    "examples": [
+      "teman sebelah",
+      "rekan satu tim",
+      "admin",
+      "resepsionis",
+      "atasan"
+    ]
+  },
+  {
+    "id": "Teman kantor bilang telat karena apa?",
+    "en": "What reason does a coworker usually give for being late?",
+    "category": "office",
+    "examples": [
+      "macet",
+      "hujan",
+      "bangun kesiangan",
+      "motor mogok",
+      "kereta terlambat"
+    ]
+  },
+  {
+    "id": "Apa yang biasa dicari di pantry kantor?",
+    "en": "What do people usually look for in the office pantry?",
+    "category": "office",
+    "examples": [
+      "kopi",
+      "gula",
+      "gelas",
+      "sendok",
+      "air panas"
+    ]
+  },
+  {
+    "id": "Satu kata apa yang sering muncul di grup WA kantor?",
+    "en": "Name a word that often appears in the office WhatsApp group.",
+    "category": "office",
+    "examples": [
+      "siap",
+      "izin",
+      "besok",
+      "rapat",
+      "oke"
+    ]
+  },
+  {
+    "id": "Kenapa orang di rapat online suka matiin kamera?",
+    "en": "Why do people often turn their cameras off in online meetings?",
+    "category": "office",
+    "examples": [
+      "sinyal jelek",
+      "makan",
+      "belum mandi",
+      "hemat kuota",
+      "lagi di jalan"
+    ]
+  },
+  {
+    "id": "Apa yang sering ada di meja rapat selain laptop?",
+    "en": "What is often on the meeting table besides laptops?",
+    "category": "office",
+    "examples": [
+      "air mineral",
+      "notulen",
+      "proyektor",
+      "kabel",
+      "snack"
+    ]
+  },
+  {
+    "id": "Kalau rapat batal, kamu biasanya langsung ngapain?",
+    "en": "What do you usually do right away when a meeting is canceled?",
+    "category": "office",
+    "examples": [
+      "makan",
+      "ngopi",
+      "lanjut kerja",
+      "istirahat",
+      "pulang"
+    ]
+  },
+  {
+    "id": "Apa yang sering dibawa balik dari makan siang di luar?",
+    "en": "What do people often bring back from eating lunch out?",
+    "category": "office",
+    "examples": [
+      "es teh",
+      "kopi",
+      "gorengan",
+      "buah",
+      "bon"
+    ]
+  },
+  {
+    "id": "Pas printer macet, apa yang biasa dicoba dulu?",
+    "en": "When the printer jams, what's the first thing people try?",
+    "category": "office",
+    "examples": [
+      "buka penutup",
+      "tarik kertas",
+      "nyalakan ulang",
+      "panggil teknisi",
+      "cek baki"
+    ]
+  },
+  {
+    "id": "Barang apa yang sering dititip beli kalau ada yang ke minimarket?",
+    "en": "What do coworkers often ask you to pick up from the minimarket?",
+    "category": "office",
+    "examples": [
+      "kopi",
+      "air mineral",
+      "tisu",
+      "biskuit",
+      "permen"
+    ]
+  },
+  {
+    "id": "Benda apa yang suka diajak ngomong pas ngadat?",
+    "en": "What do people talk to when it stops working?",
+    "category": "funny",
+    "examples": [
+      "motor",
+      "laptop",
+      "printer",
+      "remote",
+      "HP"
+    ]
+  },
+  {
+    "id": "Pas ketiduran di grup video call, alasanmu apa?",
+    "en": "What's your excuse for dozing off on a group video call?",
+    "category": "funny",
+    "examples": [
+      "sinyal hilang",
+      "lembur",
+      "salah pencet",
+      "obat flu",
+      "layar macet"
+    ]
+  },
+  {
+    "id": "Benda apa di warung yang bisa jadi mikrofon dadakan?",
+    "en": "What item at a food stall could make a makeshift microphone?",
+    "category": "funny",
+    "examples": [
+      "sendok",
+      "botol",
+      "sapu",
+      "cabai",
+      "centong"
+    ]
+  },
+  {
+    "id": "Apa yang kamu lakukan habis melambaikan tangan ke ojol yang salah?",
+    "en": "What do you do after waving to the wrong ride-hailing driver?",
+    "category": "funny",
+    "examples": [
+      "senyum",
+      "pura pura telepon",
+      "cek HP",
+      "balik badan",
+      "minta maaf"
+    ]
+  },
+  {
+    "id": "Bunyi pedagang keliling mana yang gampang kamu tirukan?",
+    "en": "Which street vendor's call is easy to imitate?",
+    "category": "funny",
+    "examples": [
+      "bakso",
+      "sate",
+      "roti",
+      "siomay",
+      "tukang sayur"
+    ]
+  },
+  {
+    "id": "Di mana kaus kaki sebelah bisa nyasar pas ngekos?",
+    "en": "Where might a single sock end up when you rent a room?",
+    "category": "funny",
+    "examples": [
+      "kolong kasur",
+      "jemuran",
+      "kamar mandi",
+      "ember",
+      "laundry"
+    ]
+  },
+  {
+    "id": "Benda apa di hajatan yang paling lucu dijadiin topi?",
+    "en": "What would make the funniest hat at a celebration?",
+    "category": "funny",
+    "examples": [
+      "tudung saji",
+      "piring kertas",
+      "bakul",
+      "gelas plastik",
+      "kotak nasi"
+    ]
+  },
+  {
+    "id": "Barang apa yang bikin kamu heboh kalau jatuh ke got?",
+    "en": "What would you make a scene over if it fell down a drain?",
+    "category": "funny",
+    "examples": [
+      "HP",
+      "kunci motor",
+      "kacamata",
+      "dompet",
+      "sandal"
+    ]
+  },
+  {
+    "id": "Alasan ngaco apa yang bisa dipakai kalau sandal ketuker?",
+    "en": "What's a ridiculous excuse for coming home in someone else's sandals?",
+    "category": "funny",
+    "examples": [
+      "warnanya sama",
+      "dipinjam kucing",
+      "gelap",
+      "buru buru",
+      "sandal kabur"
+    ]
+  },
+  {
+    "id": "Apa yang diam-diam kamu lakukan kalau sendirian di lift mal?",
+    "en": "What do you secretly do alone in a mall elevator?",
+    "category": "funny",
+    "examples": [
+      "nyanyi",
+      "joget",
+      "ngaca",
+      "selfie",
+      "bersiul"
+    ]
+  },
+  {
+    "id": "Apa yang sering nyempil di bawah kasur anak kos?",
+    "en": "What often ends up under a renter's bed?",
+    "category": "home",
+    "examples": [
+      "sandal",
+      "debu",
+      "kardus",
+      "kaus kaki",
+      "botol"
+    ]
+  },
+  {
+    "id": "Di dapur kos, barang apa yang paling sering dipinjam?",
+    "en": "In a shared boarding-house kitchen, what do people borrow most often?",
+    "category": "home",
+    "examples": [
+      "panci",
+      "pisau",
+      "sendok",
+      "piring",
+      "wajan"
+    ]
+  },
+  {
+    "id": "Apa yang biasanya digantung di kamar mandi rumah?",
+    "en": "What usually hangs in the bathroom at home?",
+    "category": "home",
+    "examples": [
+      "handuk",
+      "gayung",
+      "baju",
+      "sikat mandi",
+      "sabun"
+    ]
+  },
+  {
+    "id": "Kalau jemuran belum kering dan mau hujan, dipindah ke mana?",
+    "en": "Where do you move damp laundry when it's about to rain?",
+    "category": "home",
+    "examples": [
+      "teras",
+      "garasi",
+      "dalam rumah",
+      "bawah kanopi",
+      "kamar"
+    ]
+  },
+  {
+    "id": "Pekerjaan rumah apa yang suka ditunda sampai akhir pekan?",
+    "en": "What household chore often gets put off until the weekend?",
+    "category": "home",
+    "examples": [
+      "cuci baju",
+      "nyetrika",
+      "pel lantai",
+      "ganti sprei",
+      "bersihin kamar mandi"
+    ]
+  },
+  {
+    "id": "Apa yang biasa disimpan di toples bekas kue Lebaran?",
+    "en": "What do people keep in an old Lebaran cookie jar?",
+    "category": "home",
+    "examples": [
+      "kerupuk",
+      "keripik",
+      "benang",
+      "uang receh",
+      "bumbu"
+    ]
+  },
+  {
+    "id": "Apa yang biasa ditaruh di meja makan selain piring?",
+    "en": "What usually sits on the dining table besides plates?",
+    "category": "home",
+    "examples": [
+      "sambal",
+      "tisu",
+      "gelas",
+      "sendok",
+      "tudung saji"
+    ]
+  },
+  {
+    "id": "Apa yang biasa dititipkan di pagar saat rumah kosong?",
+    "en": "What gets left at the gate when nobody's home?",
+    "category": "home",
+    "examples": [
+      "paket",
+      "galon",
+      "surat",
+      "makanan",
+      "koran"
+    ]
+  },
+  {
+    "id": "Apa yang orang cari dulu kalau token listrik mulai bunyi?",
+    "en": "What do people look for first when the prepaid electricity meter starts beeping?",
+    "category": "home",
+    "examples": [
+      "HP",
+      "nomor meter",
+      "struk",
+      "dompet",
+      "kode token"
+    ]
+  },
+  {
+    "id": "Kalau denger tukang sayur lewat, apa yang mau dibeli?",
+    "en": "When you hear the produce vendor passing by, what do you want to buy?",
+    "category": "home",
+    "examples": [
+      "bayam",
+      "kangkung",
+      "tomat",
+      "tahu",
+      "tempe"
+    ]
+  },
+  {
+    "id": "Di pos ronda ada kartu remi, main apa?",
+    "en": "There's a deck of cards at the neighborhood watch post. What do you play?",
+    "category": "games",
+    "examples": [
+      "capsa",
+      "cangkul",
+      "remi",
+      "poker",
+      "solitaire"
+    ]
+  },
+  {
+    "id": "Hadiah lomba kecil di RT biasanya apa?",
+    "en": "What's a typical prize for a small neighborhood contest?",
+    "category": "games",
+    "examples": [
+      "buku tulis",
+      "mi instan",
+      "alat tulis",
+      "handuk",
+      "payung"
+    ]
+  },
+  {
+    "id": "Main apa kalau cuma ada kertas sama pulpen?",
+    "en": "What can you play with just paper and a pen?",
+    "category": "games",
+    "examples": [
+      "tebak gambar",
+      "sos",
+      "kapal perang",
+      "sambung kata",
+      "hangman"
+    ]
+  },
+  {
+    "id": "Biar bisa minta ulang pas kalah, biasanya bilang apa?",
+    "en": "What do people say to get a rematch after losing?",
+    "category": "games",
+    "examples": [
+      "belum siap",
+      "tadi curang",
+      "salah pencet",
+      "baru pemanasan",
+      "sekali lagi"
+    ]
+  },
+  {
+    "id": "Main apa yang cukup pakai tangan sambil nunggu pesanan?",
+    "en": "What hand game can you play while waiting for your order?",
+    "category": "games",
+    "examples": [
+      "suit",
+      "hompimpa",
+      "tepuk tangan",
+      "adu jempol",
+      "tebak jari"
+    ]
+  },
+  {
+    "id": "Warna apa yang kamu rebutin pas pilih pion?",
+    "en": "What color do you try to grab when picking a game piece?",
+    "category": "games",
+    "examples": [
+      "merah",
+      "biru",
+      "kuning",
+      "hijau",
+      "hitam"
+    ]
+  },
+  {
+    "id": "Benda apa yang enak buat sasaran lempar di halaman?",
+    "en": "What makes a good throwing target in the yard?",
+    "category": "games",
+    "examples": [
+      "botol",
+      "ember",
+      "kaleng",
+      "keranjang",
+      "kardus"
+    ]
+  },
+  {
+    "id": "Kalau tim futsalmu menang, kamu teriak apa?",
+    "en": "What do you shout when your futsal team wins?",
+    "category": "games",
+    "examples": [
+      "menang",
+      "gol",
+      "mantap",
+      "yes",
+      "juara"
+    ]
+  },
+  {
+    "id": "Lagi mati lampu di kos, main apa bareng teman?",
+    "en": "What can you play with friends during a blackout at your boarding house?",
+    "category": "games",
+    "examples": [
+      "tebak suara",
+      "tebak lagu",
+      "cerita horor",
+      "tebak kata",
+      "suit"
+    ]
+  },
+  {
+    "id": "Giliran main masih lama, biasanya kamu ngapain?",
+    "en": "What do you do when you've got a long wait for your turn?",
+    "category": "games",
+    "examples": [
+      "ngemil",
+      "main HP",
+      "ngobrol",
+      "nonton pemain",
+      "minum"
+    ]
+  },
+  {
+    "id": "Emoji apa yang sering muncul di grup keluarga?",
+    "en": "What emoji often shows up in the family group chat?",
+    "category": "social",
+    "examples": [
+      "jempol",
+      "tertawa",
+      "hati",
+      "doa",
+      "senyum"
+    ]
+  },
+  {
+    "id": "Kenapa chat WA kadang baru dibalas besoknya?",
+    "en": "Why might a WhatsApp message only get a reply the next day?",
+    "category": "social",
+    "examples": [
+      "ketiduran",
+      "sibuk",
+      "lupa",
+      "kuota habis",
+      "HP mati"
+    ]
+  },
+  {
+    "id": "Kalau baru kenalan di arisan, biasanya ngobrol soal apa?",
+    "en": "What do people talk about after meeting at an arisan gathering?",
+    "category": "social",
+    "examples": [
+      "keluarga",
+      "kerjaan",
+      "makanan",
+      "rumah",
+      "cuaca"
+    ]
+  },
+  {
+    "id": "Barang apa yang suka dipinjam dari teman pas lagi nongkrong?",
+    "en": "What do you often borrow from a friend while hanging out?",
+    "category": "social",
+    "examples": [
+      "charger",
+      "power bank",
+      "tisu",
+      "pulpen",
+      "korek"
+    ]
+  },
+  {
+    "id": "Apa yang sering difoto duluan sebelum mulai makan bareng?",
+    "en": "What do people usually photograph first before a meal together?",
+    "category": "social",
+    "examples": [
+      "makanan",
+      "minuman",
+      "menu",
+      "teman",
+      "meja"
+    ]
+  },
+  {
+    "id": "Kenapa orang suka mute grup WA warga?",
+    "en": "Why do people mute the neighborhood WhatsApp group?",
+    "category": "social",
+    "examples": [
+      "notifikasi ramai",
+      "iklan",
+      "debat",
+      "pesan berantai",
+      "jam tidur"
+    ]
+  },
+  {
+    "id": "Kalau mau ketemuan dekat stasiun, janjian di mana?",
+    "en": "Where would you arrange to meet near a train station?",
+    "category": "social",
+    "examples": [
+      "pintu keluar",
+      "halte",
+      "minimarket",
+      "kedai kopi",
+      "parkiran"
+    ]
+  },
+  {
+    "id": "Hadiah apa yang gampang dibeli dadakan buat ulang tahun teman?",
+    "en": "What birthday gift can you get at the last minute for a friend?",
+    "category": "social",
+    "examples": [
+      "cokelat",
+      "bunga",
+      "boneka",
+      "voucher",
+      "buku"
+    ]
+  },
+  {
+    "id": "Kenapa orang mendadak batal ikut bukber?",
+    "en": "Why might someone suddenly cancel plans to break the fast together?",
+    "category": "social",
+    "examples": [
+      "lembur",
+      "sakit",
+      "hujan",
+      "macet",
+      "acara keluarga"
+    ]
+  },
+  {
+    "id": "Apa kalimat yang sering dikirim orang yang baru mau berangkat?",
+    "en": "What do people often text when they're only just about to leave?",
+    "category": "social",
+    "examples": [
+      "otw",
+      "sebentar lagi",
+      "lagi siap siap",
+      "bentar ya",
+      "baru keluar"
+    ]
+  },
+  {
+    "id": "Hewan apa yang sering mondar-mandir dekat warung makan?",
+    "en": "What animal often wanders around food stalls?",
+    "category": "animals",
+    "examples": [
+      "kucing",
+      "ayam",
+      "tikus",
+      "lalat",
+      "anjing"
+    ]
+  },
+  {
+    "id": "Hewan apa yang sering kelihatan lambat di kebun?",
+    "en": "What animal is often seen moving slowly in a garden?",
+    "category": "animals",
+    "examples": [
+      "siput",
+      "ulat",
+      "kura kura",
+      "cacing",
+      "kaki seribu"
+    ]
+  },
+  {
+    "id": "Hewan apa yang suka muncul di teras habis hujan?",
+    "en": "What animal often appears on the porch after rain?",
+    "category": "animals",
+    "examples": [
+      "kodok",
+      "siput",
+      "laron",
+      "cacing",
+      "semut"
+    ]
+  },
+  {
+    "id": "Burung apa yang sering terdengar dari sangkar di teras?",
+    "en": "What bird can you often hear in a cage on the porch?",
+    "category": "animals",
+    "examples": [
+      "kenari",
+      "murai",
+      "perkutut",
+      "pleci",
+      "lovebird"
+    ]
+  },
+  {
+    "id": "Hewan apa yang suka merayap di tembok dapur?",
+    "en": "What animal often crawls along a kitchen wall?",
+    "category": "animals",
+    "examples": [
+      "cicak",
+      "semut",
+      "kecoa",
+      "laba laba",
+      "tokek"
+    ]
+  },
+  {
+    "id": "Hewan belang apa yang kamu cari dulu di kebun binatang?",
+    "en": "Which striped animal would you look for first at the zoo?",
+    "category": "animals",
+    "examples": [
+      "zebra",
+      "harimau",
+      "ular",
+      "ikan badut",
+      "lebah"
+    ]
+  },
+  {
+    "id": "Hewan kecil apa yang biasanya ngumpul dekat lampu teras?",
+    "en": "What small animal usually gathers near the porch light?",
+    "category": "animals",
+    "examples": [
+      "laron",
+      "ngengat",
+      "nyamuk",
+      "semut terbang",
+      "capung"
+    ]
+  },
+  {
+    "id": "Hewan bercapit apa yang bisa kamu pesan di warung seafood?",
+    "en": "What animal with pincers can you order at a seafood stall?",
+    "category": "animals",
+    "examples": [
+      "kepiting",
+      "rajungan",
+      "lobster",
+      "udang galah",
+      "udang mantis"
+    ]
+  },
+  {
+    "id": "Hewan apa yang suka bikin suara malam-malam dekat rumah?",
+    "en": "What animal often makes noise near the house at night?",
+    "category": "animals",
+    "examples": [
+      "jangkrik",
+      "kodok",
+      "tokek",
+      "kucing",
+      "anjing"
+    ]
+  },
+  {
+    "id": "Hewan apa yang bisa kelihatan kalau jalan di pinggir sawah?",
+    "en": "What animal might you spot while walking by a rice field?",
+    "category": "animals",
+    "examples": [
+      "bebek",
+      "keong",
+      "belut",
+      "burung pipit",
+      "capung"
+    ]
+  },
+  {
+    "id": "Kalau bisa teleportasi buat makan siang, kamu mau ke mana?",
+    "en": "If you could teleport for lunch, where would you go?",
+    "category": "imagination",
+    "examples": [
+      "warteg",
+      "Padang",
+      "Bandung",
+      "rumah ibu",
+      "pasar"
+    ]
+  },
+  {
+    "id": "Kalau kulkas kos bisa ngomong, dia bakal protes soal apa?",
+    "en": "If the shared fridge could talk, what would it complain about?",
+    "category": "imagination",
+    "examples": [
+      "bau durian",
+      "makanan basi",
+      "listrik mati",
+      "pintu kebuka",
+      "kepenuhan"
+    ]
+  },
+  {
+    "id": "Kalau kucing warung punya pekerjaan, cocoknya jadi apa?",
+    "en": "If the food stall cat had a job, what job would suit it?",
+    "category": "imagination",
+    "examples": [
+      "satpam",
+      "kasir",
+      "tukang parkir",
+      "koki",
+      "penjaga toko"
+    ]
+  },
+  {
+    "id": "Pas kena macet, kekuatan super apa yang paling kamu mau?",
+    "en": "Stuck in traffic, which superpower would you want most?",
+    "category": "imagination",
+    "examples": [
+      "terbang",
+      "teleportasi",
+      "hentikan waktu",
+      "tembus tembok",
+      "bisa menyusut"
+    ]
+  },
+  {
+    "id": "Kalau rumah punya ruang rahasia, mau kamu isi apa?",
+    "en": "If your home had a secret room, what would you put in it?",
+    "category": "imagination",
+    "examples": [
+      "koleksi camilan",
+      "buku",
+      "kasur",
+      "konsol",
+      "uang"
+    ]
+  },
+  {
+    "id": "Kalau punya robot di kos, tugas pertamanya apa?",
+    "en": "If you had a robot at your boarding house, what would its first job be?",
+    "category": "imagination",
+    "examples": [
+      "cuci piring",
+      "nyapu",
+      "masak",
+      "lipat baju",
+      "buang sampah"
+    ]
+  },
+  {
+    "id": "Kalau RT bikin hari libur baru, mau merayakan apa?",
+    "en": "If your neighborhood invented a holiday, what should it celebrate?",
+    "category": "imagination",
+    "examples": [
+      "makan gratis",
+      "gorengan",
+      "tidur siang",
+      "kucing",
+      "anti macet"
+    ]
+  },
+  {
+    "id": "Kalau klakson motor bisa diganti, kamu mau bunyi apa?",
+    "en": "If you could replace your motorbike horn sound, what would you choose?",
+    "category": "imagination",
+    "examples": [
+      "suara bebek",
+      "bel bakso",
+      "ketawa",
+      "suara kucing",
+      "lonceng"
+    ]
+  },
+  {
+    "id": "Kalau mainan masa kecil bisa hidup, kamu pilih yang mana?",
+    "en": "If a childhood toy could come to life, which would you pick?",
+    "category": "imagination",
+    "examples": [
+      "boneka",
+      "robot",
+      "mobil mainan",
+      "layangan",
+      "gasing"
+    ]
+  },
+  {
+    "id": "Kalau bayar di warung pakai makanan, kamu mau pakai apa?",
+    "en": "If you could pay at a food stall with food, what would you use?",
+    "category": "imagination",
+    "examples": [
+      "kerupuk",
+      "permen",
+      "telur",
+      "tempe",
+      "pisang"
+    ]
+  }
+]

@@ -1,0 +1,3696 @@
+[
+  {
+    "topic": "trivia",
+    "id": "Sebut satu planet di Tata Surya.",
+    "en": "Name a planet in the Solar System.",
+    "examples": [
+      "Bumi",
+      "Mars",
+      "Jupiter",
+      "Saturnus",
+      "Merkurius"
+    ],
+    "extra": [
+      "Venus",
+      "Uranus",
+      "Neptunus"
+    ],
+    "aliases": [
+      [
+        "Bumi",
+        "Earth"
+      ],
+      [
+        "Jupiter",
+        "Yupiter"
+      ],
+      [
+        "Saturnus",
+        "Saturn"
+      ],
+      [
+        "Merkurius",
+        "Mercury"
+      ],
+      [
+        "Neptunus",
+        "Neptune"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu warna pelangi yang biasa diajarkan di sekolah.",
+    "en": "Name one rainbow color commonly taught at school.",
+    "examples": [
+      "merah",
+      "jingga",
+      "kuning",
+      "hijau",
+      "biru"
+    ],
+    "extra": [
+      "nila",
+      "ungu"
+    ],
+    "aliases": [
+      [
+        "merah",
+        "red"
+      ],
+      [
+        "jingga",
+        "oranye",
+        "orange"
+      ],
+      [
+        "kuning",
+        "yellow"
+      ],
+      [
+        "hijau",
+        "green"
+      ],
+      [
+        "biru",
+        "blue"
+      ],
+      [
+        "nila",
+        "indigo"
+      ],
+      [
+        "ungu",
+        "violet",
+        "purple"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu jenis buah catur.",
+    "en": "Name one type of chess piece.",
+    "examples": [
+      "raja",
+      "ratu",
+      "benteng",
+      "kuda",
+      "gajah"
+    ],
+    "extra": [
+      "pion"
+    ],
+    "aliases": [
+      [
+        "raja",
+        "king"
+      ],
+      [
+        "ratu",
+        "menteri",
+        "queen"
+      ],
+      [
+        "benteng",
+        "rook"
+      ],
+      [
+        "kuda",
+        "knight"
+      ],
+      [
+        "gajah",
+        "uskup",
+        "bishop"
+      ],
+      [
+        "pion",
+        "bidak",
+        "pawn"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu huruf vokal dalam bahasa Indonesia.",
+    "en": "Name a vowel letter in the Indonesian alphabet.",
+    "examples": [
+      "A",
+      "I",
+      "U",
+      "E",
+      "O"
+    ],
+    "extra": [],
+    "aliases": [],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu tim nasional yang juara Piala Dunia FIFA putra sebelum 2025.",
+    "en": "Name a national team that won the men's FIFA World Cup before 2025.",
+    "examples": [
+      "Brasil",
+      "Argentina",
+      "Jerman",
+      "Prancis",
+      "Italia"
+    ],
+    "extra": [
+      "Spanyol",
+      "Inggris",
+      "Uruguay"
+    ],
+    "aliases": [
+      [
+        "Brasil",
+        "Brazil"
+      ],
+      [
+        "Jerman",
+        "Germany",
+        "Jerman Barat",
+        "West Germany"
+      ],
+      [
+        "Prancis",
+        "Perancis",
+        "France"
+      ],
+      [
+        "Italia",
+        "Italy"
+      ],
+      [
+        "Spanyol",
+        "Spain"
+      ],
+      [
+        "Inggris",
+        "England"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu cabang olahraga di Olimpiade Paris 2024.",
+    "en": "Name a sport at the Paris 2024 Olympics.",
+    "examples": [
+      "bulu tangkis",
+      "sepak bola",
+      "bola basket",
+      "renang",
+      "atletik"
+    ],
+    "extra": [
+      "panahan",
+      "anggar",
+      "gulat",
+      "tinju",
+      "judo",
+      "taekwondo",
+      "hoki",
+      "selancar",
+      "skateboard",
+      "tenis",
+      "tenis meja",
+      "bola voli",
+      "voli pantai",
+      "bola tangan",
+      "rugby tujuh",
+      "golf",
+      "menembak",
+      "angkat besi",
+      "balap sepeda",
+      "panjat tebing",
+      "berkuda",
+      "dayung",
+      "kano",
+      "layar",
+      "triatlon",
+      "loncat indah",
+      "renang artistik",
+      "polo air",
+      "senam",
+      "breaking",
+      "pentatlon modern",
+      "maraton renang",
+      "basket 3x3"
+    ],
+    "aliases": [
+      [
+        "bulu tangkis",
+        "badminton"
+      ],
+      [
+        "sepak bola",
+        "football",
+        "soccer"
+      ],
+      [
+        "bola basket",
+        "basketball",
+        "basket"
+      ],
+      [
+        "renang",
+        "swimming"
+      ],
+      [
+        "atletik",
+        "athletics"
+      ],
+      [
+        "panahan",
+        "archery"
+      ],
+      [
+        "anggar",
+        "fencing"
+      ],
+      [
+        "gulat",
+        "wrestling"
+      ],
+      [
+        "tinju",
+        "boxing"
+      ],
+      [
+        "hoki",
+        "hockey"
+      ],
+      [
+        "selancar",
+        "surfing"
+      ],
+      [
+        "skateboard",
+        "skateboarding"
+      ],
+      [
+        "tenis",
+        "tennis"
+      ],
+      [
+        "tenis meja",
+        "table tennis",
+        "ping pong"
+      ],
+      [
+        "bola voli",
+        "volleyball",
+        "voli"
+      ],
+      [
+        "voli pantai",
+        "beach volleyball"
+      ],
+      [
+        "bola tangan",
+        "handball"
+      ],
+      [
+        "rugby tujuh",
+        "rugby sevens",
+        "rugby"
+      ],
+      [
+        "menembak",
+        "shooting"
+      ],
+      [
+        "angkat besi",
+        "weightlifting"
+      ],
+      [
+        "balap sepeda",
+        "cycling"
+      ],
+      [
+        "panjat tebing",
+        "sport climbing"
+      ],
+      [
+        "berkuda",
+        "equestrian"
+      ],
+      [
+        "dayung",
+        "rowing"
+      ],
+      [
+        "kano",
+        "canoeing"
+      ],
+      [
+        "layar",
+        "sailing"
+      ],
+      [
+        "triatlon",
+        "triathlon"
+      ],
+      [
+        "loncat indah",
+        "diving"
+      ],
+      [
+        "renang artistik",
+        "artistic swimming"
+      ],
+      [
+        "polo air",
+        "water polo"
+      ],
+      [
+        "senam",
+        "gymnastics"
+      ],
+      [
+        "breaking",
+        "breakdance"
+      ],
+      [
+        "pentatlon modern",
+        "modern pentathlon"
+      ],
+      [
+        "maraton renang",
+        "marathon swimming"
+      ],
+      [
+        "basket 3x3",
+        "3x3 basketball"
+      ],
+      [
+        "balap sepeda",
+        "BMX",
+        "mountain bike",
+        "sepeda trek",
+        "sepeda jalan raya"
+      ],
+      [
+        "senam",
+        "senam artistik",
+        "senam ritmik",
+        "trampolin"
+      ]
+    ]
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu hewan dalam shio Tionghoa.",
+    "en": "Name an animal from the Chinese zodiac.",
+    "examples": [
+      "tikus",
+      "kerbau",
+      "harimau",
+      "kelinci",
+      "naga"
+    ],
+    "extra": [
+      "ular",
+      "kuda",
+      "kambing",
+      "monyet",
+      "ayam",
+      "anjing",
+      "babi"
+    ],
+    "aliases": [
+      [
+        "tikus",
+        "rat"
+      ],
+      [
+        "kerbau",
+        "ox",
+        "sapi"
+      ],
+      [
+        "harimau",
+        "tiger",
+        "macan"
+      ],
+      [
+        "kelinci",
+        "rabbit"
+      ],
+      [
+        "naga",
+        "dragon"
+      ],
+      [
+        "ular",
+        "snake"
+      ],
+      [
+        "kuda",
+        "horse"
+      ],
+      [
+        "kambing",
+        "goat",
+        "domba",
+        "sheep"
+      ],
+      [
+        "monyet",
+        "monkey"
+      ],
+      [
+        "ayam",
+        "rooster",
+        "ayam jantan"
+      ],
+      [
+        "anjing",
+        "dog"
+      ],
+      [
+        "babi",
+        "pig"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu nama jari tangan.",
+    "en": "Name a finger on the human hand.",
+    "examples": [
+      "ibu jari",
+      "telunjuk",
+      "jari tengah",
+      "jari manis",
+      "kelingking"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "ibu jari",
+        "jempol",
+        "thumb"
+      ],
+      [
+        "telunjuk",
+        "index finger"
+      ],
+      [
+        "jari tengah",
+        "middle finger"
+      ],
+      [
+        "jari manis",
+        "ring finger"
+      ],
+      [
+        "kelingking",
+        "pinky",
+        "little finger"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu unsur kimia yang namanya sering dipakai dalam kehidupan sehari-hari.",
+    "en": "Name a chemical element you hear about in everyday life.",
+    "examples": [
+      "oksigen",
+      "karbon",
+      "besi",
+      "emas",
+      "perak"
+    ],
+    "extra": [
+      "hidrogen",
+      "nitrogen",
+      "aluminium",
+      "tembaga",
+      "seng",
+      "timah",
+      "timbal",
+      "raksa",
+      "natrium",
+      "kalium",
+      "kalsium",
+      "helium",
+      "klorin",
+      "silikon",
+      "magnesium",
+      "uranium",
+      "neon",
+      "fluorin",
+      "fosfor",
+      "belerang",
+      "nikel",
+      "kromium",
+      "litium",
+      "kobalt",
+      "mangan",
+      "iodin"
+    ],
+    "aliases": [
+      [
+        "oksigen",
+        "oxygen",
+        "O"
+      ],
+      [
+        "karbon",
+        "carbon",
+        "C"
+      ],
+      [
+        "besi",
+        "iron",
+        "Fe"
+      ],
+      [
+        "emas",
+        "gold",
+        "Au"
+      ],
+      [
+        "perak",
+        "silver",
+        "Ag"
+      ],
+      [
+        "hidrogen",
+        "hydrogen",
+        "H"
+      ],
+      [
+        "nitrogen",
+        "N"
+      ],
+      [
+        "aluminium",
+        "aluminum",
+        "Al"
+      ],
+      [
+        "tembaga",
+        "copper",
+        "Cu"
+      ],
+      [
+        "seng",
+        "zinc",
+        "Zn"
+      ],
+      [
+        "timah",
+        "tin",
+        "Sn"
+      ],
+      [
+        "timbal",
+        "lead",
+        "Pb"
+      ],
+      [
+        "raksa",
+        "merkuri",
+        "mercury",
+        "Hg"
+      ],
+      [
+        "natrium",
+        "sodium",
+        "Na"
+      ],
+      [
+        "kalium",
+        "potassium",
+        "K"
+      ],
+      [
+        "kalsium",
+        "calcium",
+        "Ca"
+      ],
+      [
+        "helium",
+        "He"
+      ],
+      [
+        "klorin",
+        "chlorine",
+        "Cl"
+      ],
+      [
+        "silikon",
+        "silicon",
+        "Si"
+      ],
+      [
+        "magnesium",
+        "Mg"
+      ],
+      [
+        "uranium",
+        "U"
+      ],
+      [
+        "neon",
+        "Ne"
+      ],
+      [
+        "fluorin",
+        "fluorine",
+        "F"
+      ],
+      [
+        "fosfor",
+        "phosphorus",
+        "P"
+      ],
+      [
+        "belerang",
+        "sulfur",
+        "S"
+      ],
+      [
+        "nikel",
+        "nickel",
+        "Ni"
+      ],
+      [
+        "kromium",
+        "chromium",
+        "Cr"
+      ],
+      [
+        "litium",
+        "lithium",
+        "Li"
+      ],
+      [
+        "kobalt",
+        "cobalt",
+        "Co"
+      ],
+      [
+        "mangan",
+        "manganese",
+        "Mn"
+      ],
+      [
+        "iodin",
+        "iodine",
+        "I"
+      ]
+    ]
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu satuan untuk mengukur panjang.",
+    "en": "Name a unit of length.",
+    "examples": [
+      "meter",
+      "sentimeter",
+      "kilometer",
+      "milimeter",
+      "inci"
+    ],
+    "extra": [
+      "kaki",
+      "yard",
+      "mil",
+      "mikrometer",
+      "nanometer",
+      "desimeter",
+      "depa",
+      "jengkal",
+      "mil laut",
+      "tahun cahaya",
+      "parsec"
+    ],
+    "aliases": [
+      [
+        "meter",
+        "metre",
+        "m"
+      ],
+      [
+        "sentimeter",
+        "centimeter",
+        "cm"
+      ],
+      [
+        "kilometer",
+        "kilometre",
+        "km"
+      ],
+      [
+        "milimeter",
+        "millimeter",
+        "mm"
+      ],
+      [
+        "inci",
+        "inch"
+      ],
+      [
+        "kaki",
+        "foot",
+        "feet"
+      ],
+      [
+        "mil",
+        "mile"
+      ],
+      [
+        "mikrometer",
+        "micrometer",
+        "µm"
+      ],
+      [
+        "nanometer",
+        "nanometre",
+        "nm"
+      ],
+      [
+        "desimeter",
+        "decimeter",
+        "dm"
+      ],
+      [
+        "mil laut",
+        "nautical mile"
+      ],
+      [
+        "tahun cahaya",
+        "light year"
+      ],
+      [
+        "parsec",
+        "parsek"
+      ]
+    ]
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu jenis vitamin.",
+    "en": "Name a vitamin.",
+    "examples": [
+      "vitamin A",
+      "vitamin B",
+      "vitamin C",
+      "vitamin D",
+      "vitamin E"
+    ],
+    "extra": [
+      "vitamin K",
+      "vitamin B1",
+      "vitamin B2",
+      "vitamin B3",
+      "vitamin B5",
+      "vitamin B6",
+      "vitamin B7",
+      "vitamin B9",
+      "vitamin B12"
+    ],
+    "aliases": [
+      [
+        "vitamin A",
+        "A"
+      ],
+      [
+        "vitamin B",
+        "B"
+      ],
+      [
+        "vitamin C",
+        "C"
+      ],
+      [
+        "vitamin D",
+        "D"
+      ],
+      [
+        "vitamin E",
+        "E"
+      ],
+      [
+        "vitamin K",
+        "K"
+      ],
+      [
+        "vitamin B1",
+        "B1",
+        "tiamin",
+        "thiamine"
+      ],
+      [
+        "vitamin B2",
+        "B2",
+        "riboflavin"
+      ],
+      [
+        "vitamin B3",
+        "B3",
+        "niasin",
+        "niacin"
+      ],
+      [
+        "vitamin B5",
+        "B5"
+      ],
+      [
+        "vitamin B6",
+        "B6"
+      ],
+      [
+        "vitamin B7",
+        "B7",
+        "biotin"
+      ],
+      [
+        "vitamin B9",
+        "B9",
+        "folat",
+        "folate"
+      ],
+      [
+        "vitamin B12",
+        "B12",
+        "kobalamin",
+        "cobalamin"
+      ]
+    ]
+  },
+  {
+    "topic": "trivia",
+    "id": "Sebut satu alat musik yang dimainkan dengan cara ditiup.",
+    "en": "Name a musical instrument played by blowing into it.",
+    "examples": [
+      "seruling",
+      "trompet",
+      "saksofon",
+      "klarinet",
+      "harmonika"
+    ],
+    "extra": [
+      "trombon",
+      "tuba",
+      "rekorder",
+      "obo",
+      "fagot",
+      "pikolo",
+      "pianika",
+      "terompet Prancis",
+      "bagpipe",
+      "ocarina",
+      "didgeridoo",
+      "shakuhachi",
+      "saluang",
+      "serunai",
+      "seruling bambu"
+    ],
+    "aliases": [
+      [
+        "seruling",
+        "suling",
+        "flute"
+      ],
+      [
+        "trompet",
+        "trumpet",
+        "terompet"
+      ],
+      [
+        "saksofon",
+        "saxophone",
+        "sax"
+      ],
+      [
+        "klarinet",
+        "clarinet"
+      ],
+      [
+        "harmonika",
+        "harmonica"
+      ],
+      [
+        "trombon",
+        "trombone"
+      ],
+      [
+        "rekorder",
+        "recorder"
+      ],
+      [
+        "obo",
+        "oboe"
+      ],
+      [
+        "fagot",
+        "bassoon"
+      ],
+      [
+        "pikolo",
+        "piccolo"
+      ],
+      [
+        "pianika",
+        "melodica"
+      ],
+      [
+        "terompet Prancis",
+        "french horn"
+      ],
+      [
+        "bagpipe",
+        "bagpipes"
+      ],
+      [
+        "ocarina",
+        "okarina"
+      ],
+      [
+        "seruling bambu",
+        "bamboo flute"
+      ]
+    ]
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara di Asia Tenggara.",
+    "en": "Name a country in Southeast Asia.",
+    "examples": [
+      "Indonesia",
+      "Malaysia",
+      "Singapura",
+      "Thailand",
+      "Vietnam"
+    ],
+    "extra": [
+      "Filipina",
+      "Myanmar",
+      "Kamboja",
+      "Laos",
+      "Brunei",
+      "Timor-Leste"
+    ],
+    "aliases": [
+      [
+        "Singapura",
+        "Singapore"
+      ],
+      [
+        "Filipina",
+        "Philippines"
+      ],
+      [
+        "Myanmar",
+        "Burma",
+        "Birma"
+      ],
+      [
+        "Kamboja",
+        "Cambodia"
+      ],
+      [
+        "Laos",
+        "Lao PDR"
+      ],
+      [
+        "Brunei",
+        "Brunei Darussalam"
+      ],
+      [
+        "Timor-Leste",
+        "Timor Timur",
+        "East Timor"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara merdeka di Amerika Selatan.",
+    "en": "Name an independent country in South America.",
+    "examples": [
+      "Brasil",
+      "Argentina",
+      "Cile",
+      "Kolombia",
+      "Peru"
+    ],
+    "extra": [
+      "Ekuador",
+      "Uruguay",
+      "Paraguay",
+      "Bolivia",
+      "Venezuela",
+      "Guyana",
+      "Suriname"
+    ],
+    "aliases": [
+      [
+        "Brasil",
+        "Brazil"
+      ],
+      [
+        "Cile",
+        "Chile"
+      ],
+      [
+        "Kolombia",
+        "Colombia"
+      ],
+      [
+        "Ekuador",
+        "Ecuador"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara merdeka di Amerika Tengah, dari Belize sampai Panama.",
+    "en": "Name an independent country in Central America, from Belize down to Panama.",
+    "examples": [
+      "Guatemala",
+      "Belize",
+      "Honduras",
+      "El Salvador",
+      "Nikaragua"
+    ],
+    "extra": [
+      "Kosta Rika",
+      "Panama"
+    ],
+    "aliases": [
+      [
+        "Nikaragua",
+        "Nicaragua"
+      ],
+      [
+        "Kosta Rika",
+        "Costa Rica"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara merdeka di Kepulauan Karibia.",
+    "en": "Name an independent country in the Caribbean islands.",
+    "examples": [
+      "Kuba",
+      "Jamaika",
+      "Haiti",
+      "Republik Dominika",
+      "Bahama"
+    ],
+    "extra": [
+      "Barbados",
+      "Antigua dan Barbuda",
+      "Dominika",
+      "Grenada",
+      "Saint Kitts dan Nevis",
+      "Saint Lucia",
+      "Saint Vincent dan Grenadines",
+      "Trinidad dan Tobago"
+    ],
+    "aliases": [
+      [
+        "Kuba",
+        "Cuba"
+      ],
+      [
+        "Jamaika",
+        "Jamaica"
+      ],
+      [
+        "Republik Dominika",
+        "Dominican Republic"
+      ],
+      [
+        "Bahama",
+        "Bahamas"
+      ],
+      [
+        "Antigua dan Barbuda",
+        "Antigua and Barbuda"
+      ],
+      [
+        "Dominika",
+        "Dominica"
+      ],
+      [
+        "Saint Kitts dan Nevis",
+        "Saint Kitts and Nevis",
+        "St Kitts and Nevis"
+      ],
+      [
+        "Saint Lucia",
+        "St Lucia"
+      ],
+      [
+        "Saint Vincent dan Grenadines",
+        "Saint Vincent and the Grenadines",
+        "St Vincent and the Grenadines"
+      ],
+      [
+        "Trinidad dan Tobago",
+        "Trinidad and Tobago"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara di Asia Tengah.",
+    "en": "Name a country in Central Asia.",
+    "examples": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Kirgizstan",
+      "Tajikistan",
+      "Turkmenistan"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Kazakhstan",
+        "Kazakstan"
+      ],
+      [
+        "Kirgizstan",
+        "Kyrgyzstan",
+        "Kirgistan"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara Asia Selatan menurut pembagian wilayah PBB.",
+    "en": "Name a country in Southern Asia under the UN regional classification.",
+    "examples": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "extra": [
+      "Bhutan",
+      "Maladewa",
+      "Afganistan",
+      "Iran"
+    ],
+    "aliases": [
+      [
+        "Maladewa",
+        "Maldives"
+      ],
+      [
+        "Afganistan",
+        "Afghanistan"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara Afrika Utara menurut pembagian wilayah PBB.",
+    "en": "Name a country in Northern Africa under the UN regional classification.",
+    "examples": [
+      "Mesir",
+      "Maroko",
+      "Aljazair",
+      "Tunisia",
+      "Libya"
+    ],
+    "extra": [
+      "Sudan"
+    ],
+    "aliases": [
+      [
+        "Mesir",
+        "Egypt"
+      ],
+      [
+        "Maroko",
+        "Morocco"
+      ],
+      [
+        "Aljazair",
+        "Algeria"
+      ],
+      [
+        "Libya",
+        "Libia"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara Eropa Barat menurut pembagian wilayah PBB.",
+    "en": "Name a country in Western Europe under the UN regional classification.",
+    "examples": [
+      "Prancis",
+      "Jerman",
+      "Belanda",
+      "Belgia",
+      "Swiss"
+    ],
+    "extra": [
+      "Austria",
+      "Luksemburg",
+      "Monako",
+      "Liechtenstein"
+    ],
+    "aliases": [
+      [
+        "Prancis",
+        "Perancis",
+        "France"
+      ],
+      [
+        "Jerman",
+        "Germany"
+      ],
+      [
+        "Belanda",
+        "Netherlands",
+        "Holland"
+      ],
+      [
+        "Belgia",
+        "Belgium"
+      ],
+      [
+        "Swiss",
+        "Switzerland"
+      ],
+      [
+        "Luksemburg",
+        "Luxembourg"
+      ],
+      [
+        "Monako",
+        "Monaco"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu dari lima samudra di Bumi.",
+    "en": "Name one of Earth's five oceans.",
+    "examples": [
+      "Samudra Pasifik",
+      "Samudra Atlantik",
+      "Samudra Hindia",
+      "Samudra Arktik",
+      "Samudra Selatan"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Samudra Pasifik",
+        "Pasifik",
+        "Pacific Ocean"
+      ],
+      [
+        "Samudra Atlantik",
+        "Atlantik",
+        "Atlantic Ocean"
+      ],
+      [
+        "Samudra Hindia",
+        "Hindia",
+        "Indian Ocean"
+      ],
+      [
+        "Samudra Arktik",
+        "Arktik",
+        "Arctic Ocean"
+      ],
+      [
+        "Samudra Selatan",
+        "Samudra Antartika",
+        "Southern Ocean",
+        "Antarctic Ocean"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu provinsi yang wilayahnya mencakup bagian Pulau Jawa.",
+    "en": "Name an Indonesian province that includes part of the island of Java.",
+    "examples": [
+      "Banten",
+      "Jakarta",
+      "Jawa Barat",
+      "Jawa Tengah",
+      "DI Yogyakarta"
+    ],
+    "extra": [
+      "Jawa Timur"
+    ],
+    "aliases": [
+      [
+        "Jakarta",
+        "DKI Jakarta"
+      ],
+      [
+        "Jawa Barat",
+        "Jabar",
+        "West Java"
+      ],
+      [
+        "Jawa Tengah",
+        "Jateng",
+        "Central Java"
+      ],
+      [
+        "DI Yogyakarta",
+        "DIY",
+        "Yogyakarta",
+        "Daerah Istimewa Yogyakarta",
+        "Jogja",
+        "Jogjakarta",
+        "Yogya"
+      ],
+      [
+        "Jawa Timur",
+        "Jatim",
+        "East Java"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu dari lima Danau Besar di perbatasan Amerika Serikat dan Kanada atau di dekatnya.",
+    "en": "Name one of the five Great Lakes on or near the US–Canada border.",
+    "examples": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Superior",
+        "Danau Superior",
+        "Lake Superior"
+      ],
+      [
+        "Michigan",
+        "Danau Michigan",
+        "Lake Michigan"
+      ],
+      [
+        "Huron",
+        "Danau Huron",
+        "Lake Huron"
+      ],
+      [
+        "Erie",
+        "Danau Erie",
+        "Lake Erie"
+      ],
+      [
+        "Ontario",
+        "Danau Ontario",
+        "Lake Ontario"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu negara yang berbatasan darat dengan Jerman.",
+    "en": "Name a country that shares a land border with Germany.",
+    "examples": [
+      "Denmark",
+      "Polandia",
+      "Ceko",
+      "Austria",
+      "Swiss"
+    ],
+    "extra": [
+      "Prancis",
+      "Luksemburg",
+      "Belgia",
+      "Belanda"
+    ],
+    "aliases": [
+      [
+        "Polandia",
+        "Poland"
+      ],
+      [
+        "Ceko",
+        "Czechia",
+        "Czech Republic"
+      ],
+      [
+        "Swiss",
+        "Switzerland"
+      ],
+      [
+        "Prancis",
+        "Perancis",
+        "France"
+      ],
+      [
+        "Luksemburg",
+        "Luxembourg"
+      ],
+      [
+        "Belgia",
+        "Belgium"
+      ],
+      [
+        "Belanda",
+        "Netherlands",
+        "Holland"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member BTS.",
+    "en": "Name a member of BTS.",
+    "examples": [
+      "Jung Kook",
+      "Jimin",
+      "V",
+      "RM",
+      "Jin"
+    ],
+    "extra": [
+      "Suga",
+      "J-Hope"
+    ],
+    "aliases": [
+      [
+        "Jung Kook",
+        "Jeon Jungkook",
+        "JK"
+      ],
+      [
+        "Jimin",
+        "Park Jimin"
+      ],
+      [
+        "V",
+        "Kim Taehyung",
+        "Taehyung"
+      ],
+      [
+        "RM",
+        "Kim Namjoon",
+        "Namjoon",
+        "Rap Monster"
+      ],
+      [
+        "Jin",
+        "Kim Seokjin",
+        "Seokjin"
+      ],
+      [
+        "Suga",
+        "Min Yoongi",
+        "Yoongi",
+        "Agust D"
+      ],
+      [
+        "J-Hope",
+        "Jung Hoseok",
+        "Hoseok",
+        "Hobi"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member TWICE.",
+    "en": "Name a member of TWICE.",
+    "examples": [
+      "Nayeon",
+      "Sana",
+      "Momo",
+      "Jihyo",
+      "Tzuyu"
+    ],
+    "extra": [
+      "Jeongyeon",
+      "Mina",
+      "Dahyun",
+      "Chaeyoung"
+    ],
+    "aliases": [
+      [
+        "Nayeon",
+        "Im Nayeon"
+      ],
+      [
+        "Sana",
+        "Minatozaki Sana"
+      ],
+      [
+        "Momo",
+        "Hirai Momo"
+      ],
+      [
+        "Jihyo",
+        "Park Jihyo"
+      ],
+      [
+        "Tzuyu",
+        "Chou Tzuyu"
+      ],
+      [
+        "Jeongyeon",
+        "Yoo Jeongyeon"
+      ],
+      [
+        "Mina",
+        "Myoui Mina"
+      ],
+      [
+        "Dahyun",
+        "Kim Dahyun"
+      ],
+      [
+        "Chaeyoung",
+        "Son Chaeyoung"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member Stray Kids yang debut bareng grup itu pada 2018.",
+    "en": "Name a member who debuted with Stray Kids in 2018.",
+    "examples": [
+      "Bang Chan",
+      "Felix",
+      "Hyunjin",
+      "Han",
+      "Lee Know"
+    ],
+    "extra": [
+      "Changbin",
+      "Seungmin",
+      "I.N",
+      "Woojin"
+    ],
+    "aliases": [
+      [
+        "Bang Chan",
+        "Chan",
+        "Christopher Bang"
+      ],
+      [
+        "Felix",
+        "Lee Felix",
+        "Lee Yongbok",
+        "Yongbok"
+      ],
+      [
+        "Hyunjin",
+        "Hwang Hyunjin"
+      ],
+      [
+        "Han",
+        "Han Jisung",
+        "Jisung"
+      ],
+      [
+        "Lee Know",
+        "Lee Minho",
+        "Minho"
+      ],
+      [
+        "Changbin",
+        "Seo Changbin"
+      ],
+      [
+        "Seungmin",
+        "Kim Seungmin"
+      ],
+      [
+        "I.N",
+        "Yang Jeongin",
+        "Jeongin"
+      ],
+      [
+        "Woojin",
+        "Kim Woojin"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member ITZY.",
+    "en": "Name a member of ITZY.",
+    "examples": [
+      "Yeji",
+      "Lia",
+      "Ryujin",
+      "Chaeryeong",
+      "Yuna"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Yeji",
+        "Hwang Yeji"
+      ],
+      [
+        "Lia",
+        "Choi Jisu"
+      ],
+      [
+        "Ryujin",
+        "Shin Ryujin"
+      ],
+      [
+        "Chaeryeong",
+        "Lee Chaeryeong"
+      ],
+      [
+        "Yuna",
+        "Shin Yuna"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member TXT.",
+    "en": "Name a member of TXT.",
+    "examples": [
+      "Yeonjun",
+      "Soobin",
+      "Beomgyu",
+      "Taehyun",
+      "Huening Kai"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Yeonjun",
+        "Choi Yeonjun"
+      ],
+      [
+        "Soobin",
+        "Choi Soobin"
+      ],
+      [
+        "Beomgyu",
+        "Choi Beomgyu"
+      ],
+      [
+        "Taehyun",
+        "Kang Taehyun"
+      ],
+      [
+        "Huening Kai",
+        "Kai"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member yang tampil di album UNFORGIVEN milik LE SSERAFIM.",
+    "en": "Name a LE SSERAFIM member on the album UNFORGIVEN.",
+    "examples": [
+      "Sakura",
+      "Kim Chaewon",
+      "Huh Yunjin",
+      "Kazuha",
+      "Hong Eunchae"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Sakura",
+        "Miyawaki Sakura"
+      ],
+      [
+        "Kim Chaewon",
+        "Chaewon"
+      ],
+      [
+        "Huh Yunjin",
+        "Yunjin"
+      ],
+      [
+        "Kazuha",
+        "Nakamura Kazuha"
+      ],
+      [
+        "Hong Eunchae",
+        "Eunchae"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu member SEVENTEEN.",
+    "en": "Name a member of SEVENTEEN.",
+    "examples": [
+      "Mingyu",
+      "Hoshi",
+      "Woozi",
+      "Vernon",
+      "DK"
+    ],
+    "extra": [
+      "S.Coups",
+      "Jeonghan",
+      "Joshua",
+      "Jun",
+      "Wonwoo",
+      "The8",
+      "Seungkwan",
+      "Dino"
+    ],
+    "aliases": [
+      [
+        "Mingyu",
+        "Kim Mingyu"
+      ],
+      [
+        "Hoshi",
+        "Kwon Soonyoung",
+        "Soonyoung"
+      ],
+      [
+        "Woozi",
+        "Lee Jihoon",
+        "Jihoon"
+      ],
+      [
+        "Vernon",
+        "Chwe Hansol",
+        "Hansol"
+      ],
+      [
+        "DK",
+        "Dokyeom",
+        "Lee Seokmin"
+      ],
+      [
+        "S.Coups",
+        "Choi Seungcheol",
+        "Seungcheol"
+      ],
+      [
+        "Jeonghan",
+        "Yoon Jeonghan"
+      ],
+      [
+        "Joshua",
+        "Hong Jisoo"
+      ],
+      [
+        "Jun",
+        "Wen Junhui"
+      ],
+      [
+        "Wonwoo",
+        "Jeon Wonwoo"
+      ],
+      [
+        "The8",
+        "Xu Minghao",
+        "Minghao"
+      ],
+      [
+        "Seungkwan",
+        "Boo Seungkwan"
+      ],
+      [
+        "Dino",
+        "Lee Chan"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu lagu BTS di CD pertama album Proof.",
+    "en": "Name a BTS track on the first disc of Proof.",
+    "examples": [
+      "Dynamite",
+      "Butter",
+      "Yet To Come",
+      "DNA",
+      "Boy With Luv"
+    ],
+    "extra": [
+      "Born Singer",
+      "No More Dream",
+      "N.O",
+      "Boy In Luv",
+      "Danger",
+      "I Need U",
+      "Run",
+      "Fire",
+      "Blood Sweat & Tears",
+      "Spring Day",
+      "Fake Love",
+      "IDOL",
+      "ON",
+      "Life Goes On"
+    ],
+    "aliases": [
+      [
+        "Yet To Come",
+        "Yet to Come (The Most Beautiful Moment)"
+      ],
+      [
+        "Boy With Luv",
+        "Boy with Luv feat Halsey"
+      ],
+      [
+        "Fire",
+        "Burning Up"
+      ],
+      [
+        "Blood Sweat & Tears",
+        "Blood Sweat and Tears"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu lagu BLACKPINK di THE ALBUM yang rilis pada 2020.",
+    "en": "Name a BLACKPINK track on 2020's THE ALBUM.",
+    "examples": [
+      "How You Like That",
+      "Lovesick Girls",
+      "Ice Cream",
+      "Pretty Savage",
+      "Bet You Wanna"
+    ],
+    "extra": [
+      "Crazy Over You",
+      "Love To Hate Me",
+      "You Never Know"
+    ],
+    "aliases": [
+      [
+        "How You Like That",
+        "HYLT"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu lagu TWICE di mini album What Is Love?",
+    "en": "Name a TWICE track on the What Is Love? mini album.",
+    "examples": [
+      "What Is Love?",
+      "Sweet Talker",
+      "Ho!",
+      "Dejavu",
+      "Say Yes"
+    ],
+    "extra": [
+      "Stuck"
+    ],
+    "aliases": [],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu lagu di album UNFORGIVEN milik LE SSERAFIM.",
+    "en": "Name a track on LE SSERAFIM's UNFORGIVEN.",
+    "examples": [
+      "UNFORGIVEN",
+      "ANTIFRAGILE",
+      "FEARLESS",
+      "Eve Psyche & The Bluebeard’s Wife",
+      "Blue Flame"
+    ],
+    "extra": [
+      "The World Is My Oyster",
+      "The Hydra",
+      "Impurities",
+      "Burn the Bridge",
+      "No-Return",
+      "FEARNOT",
+      "Flash Forward",
+      "Fire in the Belly"
+    ],
+    "aliases": [
+      [
+        "Eve Psyche & The Bluebeard’s Wife",
+        "Eve Psyche and The Bluebeards Wife",
+        "Eve Psyche"
+      ],
+      [
+        "No-Return",
+        "No Return Into the Unknown"
+      ],
+      [
+        "FEARNOT",
+        "Between You Me and the Lamppost"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu lagu di mini album IT’z ICY milik ITZY, termasuk versi remix.",
+    "en": "Name a track on ITZY's IT’z ICY EP, including its remixes.",
+    "examples": [
+      "ICY",
+      "Cherry",
+      "IT'z Summer",
+      "Dalla Dalla DallasK Remix",
+      "Want It Imad Royal Remix"
+    ],
+    "extra": [],
+    "aliases": [
+      [
+        "Dalla Dalla DallasK Remix",
+        "Dalla Dalla"
+      ],
+      [
+        "Want It Imad Royal Remix",
+        "Want It"
+      ]
+    ],
+    "closed": true
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu pulau yang seluruh atau sebagian wilayahnya ada di Indonesia.",
+    "en": "Name an island located wholly or partly in Indonesia.",
+    "examples": [
+      "Bali",
+      "Jawa",
+      "Lombok",
+      "Sumatra",
+      "Sulawesi"
+    ],
+    "extra": [
+      "Borneo",
+      "Papua",
+      "Madura",
+      "Flores",
+      "Komodo",
+      "Sumba",
+      "Sumbawa",
+      "Timor",
+      "Alor",
+      "Rote",
+      "Nusa Penida",
+      "Nusa Lembongan",
+      "Nusa Ceningan",
+      "Batam",
+      "Bintan",
+      "Bangka",
+      "Belitung",
+      "Weh",
+      "Nias",
+      "Siberut",
+      "Ambon",
+      "Seram",
+      "Halmahera",
+      "Ternate",
+      "Tidore",
+      "Morotai",
+      "Biak",
+      "Yapen",
+      "Waigeo",
+      "Salawati",
+      "Misool",
+      "Batanta",
+      "Kisar",
+      "Buru",
+      "Wangi-Wangi",
+      "Wawonii",
+      "Buton",
+      "Muna",
+      "Kabaena",
+      "Selayar",
+      "Bawean",
+      "Karimunjawa",
+      "Nusakambangan",
+      "Pramuka",
+      "Tidung",
+      "Pari",
+      "Sebuku",
+      "Pulau Laut",
+      "Bunaken",
+      "Gili Trawangan",
+      "Gili Meno",
+      "Gili Air",
+      "Derawan",
+      "Maratua",
+      "Kakaban"
+    ],
+    "aliases": [
+      [
+        "Jawa",
+        "Java",
+        "Pulau Jawa"
+      ],
+      [
+        "Sumatra",
+        "Sumatera",
+        "Pulau Sumatra"
+      ],
+      [
+        "Sulawesi",
+        "Celebes",
+        "Pulau Sulawesi"
+      ],
+      [
+        "Borneo",
+        "Kalimantan",
+        "Pulau Borneo"
+      ],
+      [
+        "Papua",
+        "Pulau Papua",
+        "New Guinea",
+        "Nugini"
+      ],
+      [
+        "Rote",
+        "Roti",
+        "Pulau Rote"
+      ],
+      [
+        "Weh",
+        "Pulau Weh"
+      ],
+      [
+        "Bali",
+        "Pulau Bali"
+      ],
+      [
+        "Lombok",
+        "Pulau Lombok"
+      ],
+      [
+        "Madura",
+        "Pulau Madura"
+      ],
+      [
+        "Flores",
+        "Pulau Flores"
+      ],
+      [
+        "Komodo",
+        "Pulau Komodo"
+      ],
+      [
+        "Sumba",
+        "Pulau Sumba"
+      ],
+      [
+        "Sumbawa",
+        "Pulau Sumbawa"
+      ],
+      [
+        "Timor",
+        "Pulau Timor"
+      ],
+      [
+        "Alor",
+        "Pulau Alor"
+      ],
+      [
+        "Nusa Penida",
+        "Pulau Nusa Penida"
+      ],
+      [
+        "Nusa Lembongan",
+        "Pulau Nusa Lembongan"
+      ],
+      [
+        "Nusa Ceningan",
+        "Pulau Nusa Ceningan"
+      ],
+      [
+        "Batam",
+        "Pulau Batam"
+      ],
+      [
+        "Bintan",
+        "Pulau Bintan"
+      ],
+      [
+        "Bangka",
+        "Pulau Bangka"
+      ],
+      [
+        "Belitung",
+        "Pulau Belitung"
+      ],
+      [
+        "Nias",
+        "Pulau Nias"
+      ],
+      [
+        "Siberut",
+        "Pulau Siberut"
+      ],
+      [
+        "Ambon",
+        "Pulau Ambon"
+      ],
+      [
+        "Seram",
+        "Pulau Seram"
+      ],
+      [
+        "Halmahera",
+        "Pulau Halmahera"
+      ],
+      [
+        "Ternate",
+        "Pulau Ternate"
+      ],
+      [
+        "Tidore",
+        "Pulau Tidore"
+      ],
+      [
+        "Morotai",
+        "Pulau Morotai"
+      ],
+      [
+        "Biak",
+        "Pulau Biak"
+      ],
+      [
+        "Yapen",
+        "Pulau Yapen"
+      ],
+      [
+        "Waigeo",
+        "Pulau Waigeo"
+      ],
+      [
+        "Salawati",
+        "Pulau Salawati"
+      ],
+      [
+        "Misool",
+        "Pulau Misool"
+      ],
+      [
+        "Batanta",
+        "Pulau Batanta"
+      ],
+      [
+        "Kisar",
+        "Pulau Kisar"
+      ],
+      [
+        "Buru",
+        "Pulau Buru"
+      ],
+      [
+        "Wangi-Wangi",
+        "Pulau Wangi-Wangi"
+      ],
+      [
+        "Wawonii",
+        "Pulau Wawonii"
+      ],
+      [
+        "Buton",
+        "Pulau Buton"
+      ],
+      [
+        "Muna",
+        "Pulau Muna"
+      ],
+      [
+        "Kabaena",
+        "Pulau Kabaena"
+      ],
+      [
+        "Selayar",
+        "Pulau Selayar"
+      ],
+      [
+        "Bawean",
+        "Pulau Bawean"
+      ],
+      [
+        "Karimunjawa",
+        "Pulau Karimunjawa"
+      ],
+      [
+        "Nusakambangan",
+        "Pulau Nusakambangan"
+      ],
+      [
+        "Pramuka",
+        "Pulau Pramuka"
+      ],
+      [
+        "Tidung",
+        "Pulau Tidung"
+      ],
+      [
+        "Pari",
+        "Pulau Pari"
+      ],
+      [
+        "Sebuku",
+        "Pulau Sebuku"
+      ],
+      [
+        "Pulau Laut",
+        "Pulau Pulau Laut"
+      ],
+      [
+        "Bunaken",
+        "Pulau Bunaken"
+      ],
+      [
+        "Gili Trawangan",
+        "Pulau Gili Trawangan"
+      ],
+      [
+        "Gili Meno",
+        "Pulau Gili Meno"
+      ],
+      [
+        "Gili Air",
+        "Pulau Gili Air"
+      ],
+      [
+        "Derawan",
+        "Pulau Derawan"
+      ],
+      [
+        "Maratua",
+        "Pulau Maratua"
+      ],
+      [
+        "Kakaban",
+        "Pulau Kakaban"
+      ]
+    ]
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu kota yang ada di Pulau Jawa.",
+    "en": "Name a city on the island of Java.",
+    "examples": [
+      "Jakarta",
+      "Bandung",
+      "Surabaya",
+      "Yogyakarta",
+      "Semarang"
+    ],
+    "extra": [
+      "Surakarta",
+      "Bogor",
+      "Depok",
+      "Bekasi",
+      "Tangerang",
+      "Tangerang Selatan",
+      "Serang",
+      "Cilegon",
+      "Sukabumi",
+      "Cimahi",
+      "Cirebon",
+      "Tasikmalaya",
+      "Banjar",
+      "Tegal",
+      "Pekalongan",
+      "Salatiga",
+      "Magelang",
+      "Batu",
+      "Malang",
+      "Kediri",
+      "Blitar",
+      "Madiun",
+      "Mojokerto",
+      "Pasuruan",
+      "Probolinggo",
+      "Jakarta Barat",
+      "Jakarta Timur",
+      "Jakarta Pusat",
+      "Jakarta Utara",
+      "Jakarta Selatan"
+    ],
+    "aliases": [
+      [
+        "Yogyakarta",
+        "Jogja",
+        "Yogya",
+        "Jogjakarta"
+      ],
+      [
+        "Surakarta",
+        "Solo"
+      ],
+      [
+        "Tangerang Selatan",
+        "Tangsel"
+      ],
+      [
+        "Jakarta Barat",
+        "West Jakarta",
+        "Jakbar"
+      ],
+      [
+        "Jakarta Timur",
+        "East Jakarta",
+        "Jaktim"
+      ],
+      [
+        "Jakarta Pusat",
+        "Central Jakarta",
+        "Jakpus"
+      ],
+      [
+        "Jakarta Utara",
+        "North Jakarta",
+        "Jakut"
+      ],
+      [
+        "Jakarta Selatan",
+        "South Jakarta",
+        "Jaksel"
+      ]
+    ]
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu provinsi di Indonesia.",
+    "en": "Name a province in Indonesia.",
+    "examples": [
+      "Jawa Barat",
+      "Bali",
+      "Jawa Timur",
+      "Jakarta",
+      "Jawa Tengah"
+    ],
+    "extra": [
+      "Aceh",
+      "Sumatra Utara",
+      "Sumatra Barat",
+      "Riau",
+      "Kepulauan Riau",
+      "Jambi",
+      "Bengkulu",
+      "Sumatra Selatan",
+      "Bangka Belitung",
+      "Lampung",
+      "Banten",
+      "DI Yogyakarta",
+      "Nusa Tenggara Barat",
+      "Nusa Tenggara Timur",
+      "Kalimantan Barat",
+      "Kalimantan Tengah",
+      "Kalimantan Selatan",
+      "Kalimantan Timur",
+      "Kalimantan Utara",
+      "Sulawesi Utara",
+      "Gorontalo",
+      "Sulawesi Tengah",
+      "Sulawesi Barat",
+      "Sulawesi Selatan",
+      "Sulawesi Tenggara",
+      "Maluku",
+      "Maluku Utara",
+      "Papua",
+      "Papua Barat",
+      "Papua Barat Daya",
+      "Papua Tengah",
+      "Papua Selatan",
+      "Papua Pegunungan"
+    ],
+    "aliases": [
+      [
+        "Jawa Barat",
+        "Jabar",
+        "West Java"
+      ],
+      [
+        "Jawa Timur",
+        "Jatim",
+        "East Java"
+      ],
+      [
+        "Jakarta",
+        "DKI Jakarta",
+        "DKI"
+      ],
+      [
+        "Jawa Tengah",
+        "Jateng",
+        "Central Java"
+      ],
+      [
+        "Aceh",
+        "Nanggroe Aceh Darussalam",
+        "NAD"
+      ],
+      [
+        "Sumatra Utara",
+        "Sumatera Utara",
+        "Sumut",
+        "North Sumatra"
+      ],
+      [
+        "Sumatra Barat",
+        "Sumatera Barat",
+        "Sumbar",
+        "West Sumatra"
+      ],
+      [
+        "Kepulauan Riau",
+        "Kepri",
+        "Riau Islands"
+      ],
+      [
+        "Sumatra Selatan",
+        "Sumatera Selatan",
+        "Sumsel",
+        "South Sumatra"
+      ],
+      [
+        "Bangka Belitung",
+        "Kepulauan Bangka Belitung",
+        "Babel",
+        "Bangka Belitung Islands"
+      ],
+      [
+        "DI Yogyakarta",
+        "DIY",
+        "Yogyakarta",
+        "Daerah Istimewa Yogyakarta"
+      ],
+      [
+        "Nusa Tenggara Barat",
+        "NTB",
+        "West Nusa Tenggara"
+      ],
+      [
+        "Nusa Tenggara Timur",
+        "NTT",
+        "East Nusa Tenggara"
+      ],
+      [
+        "Kalimantan Barat",
+        "Kalbar",
+        "West Kalimantan"
+      ],
+      [
+        "Kalimantan Tengah",
+        "Kalteng",
+        "Central Kalimantan"
+      ],
+      [
+        "Kalimantan Selatan",
+        "Kalsel",
+        "South Kalimantan"
+      ],
+      [
+        "Kalimantan Timur",
+        "Kaltim",
+        "East Kalimantan"
+      ],
+      [
+        "Kalimantan Utara",
+        "Kaltara",
+        "North Kalimantan"
+      ],
+      [
+        "Sulawesi Utara",
+        "Sulut",
+        "North Sulawesi"
+      ],
+      [
+        "Sulawesi Tengah",
+        "Sulteng",
+        "Central Sulawesi"
+      ],
+      [
+        "Sulawesi Barat",
+        "Sulbar",
+        "West Sulawesi"
+      ],
+      [
+        "Sulawesi Selatan",
+        "Sulsel",
+        "South Sulawesi"
+      ],
+      [
+        "Sulawesi Tenggara",
+        "Sultra",
+        "Southeast Sulawesi"
+      ],
+      [
+        "Maluku",
+        "Moluccas"
+      ],
+      [
+        "Maluku Utara",
+        "Malut",
+        "North Maluku"
+      ],
+      [
+        "Papua Barat",
+        "West Papua"
+      ],
+      [
+        "Papua Barat Daya",
+        "PBD",
+        "Southwest Papua"
+      ],
+      [
+        "Papua Tengah",
+        "Central Papua"
+      ],
+      [
+        "Papua Selatan",
+        "South Papua"
+      ],
+      [
+        "Papua Pegunungan",
+        "Highland Papua"
+      ]
+    ]
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu gunung berapi di Indonesia.",
+    "en": "Name a volcano in Indonesia.",
+    "examples": [
+      "Gunung Merapi",
+      "Gunung Bromo",
+      "Gunung Semeru",
+      "Gunung Rinjani",
+      "Gunung Krakatau"
+    ],
+    "extra": [
+      "Gunung Anak Krakatau",
+      "Gunung Agung",
+      "Gunung Batur",
+      "Gunung Tambora",
+      "Gunung Kelud",
+      "Gunung Kerinci",
+      "Gunung Marapi",
+      "Gunung Gede",
+      "Gunung Pangrango",
+      "Gunung Salak",
+      "Gunung Tangkuban Parahu",
+      "Gunung Papandayan",
+      "Gunung Galunggung",
+      "Gunung Guntur",
+      "Gunung Ciremai",
+      "Gunung Slamet",
+      "Gunung Sindoro",
+      "Gunung Sumbing",
+      "Gunung Merbabu",
+      "Gunung Lawu",
+      "Gunung Arjuno",
+      "Gunung Welirang",
+      "Gunung Raung",
+      "Gunung Ijen",
+      "Gunung Kelimutu",
+      "Gunung Sinabung",
+      "Gunung Sibayak",
+      "Gunung Soputan",
+      "Gunung Karangetang",
+      "Gunung Lokon",
+      "Gunung Gamalama",
+      "Gunung Ibu",
+      "Gunung Dukono",
+      "Gunung Lewotobi",
+      "Gunung Banda Api"
+    ],
+    "aliases": [
+      [
+        "Gunung Merapi",
+        "Merapi",
+        "Mount Merapi"
+      ],
+      [
+        "Gunung Bromo",
+        "Bromo",
+        "Mount Bromo"
+      ],
+      [
+        "Gunung Semeru",
+        "Semeru",
+        "Mahameru",
+        "Mount Semeru"
+      ],
+      [
+        "Gunung Rinjani",
+        "Rinjani",
+        "Mount Rinjani"
+      ],
+      [
+        "Gunung Krakatau",
+        "Krakatau",
+        "Krakatoa",
+        "Mount Krakatau"
+      ],
+      [
+        "Gunung Anak Krakatau",
+        "Anak Krakatau",
+        "Mount Anak Krakatau"
+      ],
+      [
+        "Gunung Agung",
+        "Agung",
+        "Mount Agung"
+      ],
+      [
+        "Gunung Batur",
+        "Batur",
+        "Mount Batur"
+      ],
+      [
+        "Gunung Tambora",
+        "Tambora",
+        "Mount Tambora"
+      ],
+      [
+        "Gunung Kelud",
+        "Kelud",
+        "Kelut",
+        "Mount Kelud"
+      ],
+      [
+        "Gunung Kerinci",
+        "Kerinci",
+        "Mount Kerinci"
+      ],
+      [
+        "Gunung Marapi",
+        "Marapi",
+        "Mount Marapi"
+      ],
+      [
+        "Gunung Gede",
+        "Gede",
+        "Mount Gede"
+      ],
+      [
+        "Gunung Pangrango",
+        "Pangrango",
+        "Mount Pangrango"
+      ],
+      [
+        "Gunung Salak",
+        "Salak",
+        "Mount Salak"
+      ],
+      [
+        "Gunung Tangkuban Parahu",
+        "Tangkuban Parahu",
+        "Tangkuban Perahu",
+        "Mount Tangkuban Parahu"
+      ],
+      [
+        "Gunung Papandayan",
+        "Papandayan",
+        "Mount Papandayan"
+      ],
+      [
+        "Gunung Galunggung",
+        "Galunggung",
+        "Mount Galunggung"
+      ],
+      [
+        "Gunung Guntur",
+        "Guntur",
+        "Mount Guntur"
+      ],
+      [
+        "Gunung Ciremai",
+        "Ciremai",
+        "Ceremai",
+        "Mount Ciremai"
+      ],
+      [
+        "Gunung Slamet",
+        "Slamet",
+        "Mount Slamet"
+      ],
+      [
+        "Gunung Sindoro",
+        "Sindoro",
+        "Mount Sindoro"
+      ],
+      [
+        "Gunung Sumbing",
+        "Sumbing",
+        "Mount Sumbing"
+      ],
+      [
+        "Gunung Merbabu",
+        "Merbabu",
+        "Mount Merbabu"
+      ],
+      [
+        "Gunung Lawu",
+        "Lawu",
+        "Mount Lawu"
+      ],
+      [
+        "Gunung Arjuno",
+        "Arjuno",
+        "Arjuna",
+        "Mount Arjuno"
+      ],
+      [
+        "Gunung Welirang",
+        "Welirang",
+        "Mount Welirang"
+      ],
+      [
+        "Gunung Raung",
+        "Raung",
+        "Mount Raung"
+      ],
+      [
+        "Gunung Ijen",
+        "Ijen",
+        "Kawah Ijen",
+        "Mount Ijen"
+      ],
+      [
+        "Gunung Kelimutu",
+        "Kelimutu",
+        "Mount Kelimutu"
+      ],
+      [
+        "Gunung Sinabung",
+        "Sinabung",
+        "Mount Sinabung"
+      ],
+      [
+        "Gunung Sibayak",
+        "Sibayak",
+        "Mount Sibayak"
+      ],
+      [
+        "Gunung Soputan",
+        "Soputan",
+        "Mount Soputan"
+      ],
+      [
+        "Gunung Karangetang",
+        "Karangetang",
+        "Mount Karangetang"
+      ],
+      [
+        "Gunung Lokon",
+        "Lokon",
+        "Mount Lokon"
+      ],
+      [
+        "Gunung Gamalama",
+        "Gamalama",
+        "Mount Gamalama"
+      ],
+      [
+        "Gunung Ibu",
+        "Ibu",
+        "Mount Ibu"
+      ],
+      [
+        "Gunung Dukono",
+        "Dukono",
+        "Mount Dukono"
+      ],
+      [
+        "Gunung Lewotobi",
+        "Lewotobi",
+        "Mount Lewotobi"
+      ],
+      [
+        "Gunung Banda Api",
+        "Banda Api",
+        "Mount Banda Api"
+      ]
+    ]
+  },
+  {
+    "topic": "geography",
+    "id": "Sebut satu ibu kota negara di Asia selain Indonesia.",
+    "en": "Name a capital city of an Asian country other than Indonesia.",
+    "examples": [
+      "Tokyo",
+      "Seoul",
+      "Bangkok",
+      "Kuala Lumpur",
+      "Beijing"
+    ],
+    "extra": [
+      "Manila",
+      "Hanoi",
+      "Singapura",
+      "Phnom Penh",
+      "Vientiane",
+      "Naypyidaw",
+      "Bandar Seri Begawan",
+      "Dili",
+      "New Delhi",
+      "Islamabad",
+      "Dhaka",
+      "Kathmandu",
+      "Thimphu",
+      "Sri Jayawardenepura Kotte",
+      "Malé",
+      "Kabul",
+      "Teheran",
+      "Bagdad",
+      "Amman",
+      "Beirut",
+      "Damaskus",
+      "Riyadh",
+      "Doha",
+      "Abu Dhabi",
+      "Kuwait City",
+      "Manama",
+      "Muskat",
+      "Sana'a",
+      "Ankara",
+      "Tbilisi",
+      "Yerevan",
+      "Baku",
+      "Astana",
+      "Tashkent",
+      "Bishkek",
+      "Dushanbe",
+      "Ashgabat",
+      "Ulaanbaatar",
+      "Pyongyang",
+      "Taipei"
+    ],
+    "aliases": [
+      [
+        "Taipei",
+        "Taipei City",
+        "Taipeh",
+        "Taipei Shi",
+        "臺北",
+        "台北"
+      ],
+      [
+        "Tokyo",
+        "Tokio",
+        "Tōkyō",
+        "東京"
+      ],
+      [
+        "Kuala Lumpur",
+        "KL"
+      ],
+      [
+        "Beijing",
+        "Peking"
+      ],
+      [
+        "Singapura",
+        "Singapore"
+      ],
+      [
+        "Phnom Penh",
+        "Pnom Penh"
+      ],
+      [
+        "Vientiane",
+        "Viangchan"
+      ],
+      [
+        "Naypyidaw",
+        "Nay Pyi Taw"
+      ],
+      [
+        "Bandar Seri Begawan",
+        "BSB"
+      ],
+      [
+        "New Delhi",
+        "Delhi"
+      ],
+      [
+        "Dhaka",
+        "Dacca"
+      ],
+      [
+        "Kathmandu",
+        "Katmandu"
+      ],
+      [
+        "Sri Jayawardenepura Kotte",
+        "Sri Jayewardenepura Kotte",
+        "Kotte"
+      ],
+      [
+        "Teheran",
+        "Tehran"
+      ],
+      [
+        "Bagdad",
+        "Baghdad"
+      ],
+      [
+        "Damaskus",
+        "Damascus"
+      ],
+      [
+        "Riyadh",
+        "Riyad"
+      ],
+      [
+        "Kuwait City",
+        "Kota Kuwait"
+      ],
+      [
+        "Muskat",
+        "Muscat"
+      ],
+      [
+        "Yerevan",
+        "Erevan"
+      ],
+      [
+        "Tashkent",
+        "Taskent"
+      ],
+      [
+        "Bishkek",
+        "Biskek"
+      ],
+      [
+        "Ashgabat",
+        "Asgabat"
+      ],
+      [
+        "Ulaanbaatar",
+        "Ulan Bator"
+      ]
+    ]
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu girl group K-pop.",
+    "en": "Name a K-pop girl group.",
+    "examples": [
+      "BLACKPINK",
+      "TWICE",
+      "Girls' Generation",
+      "NewJeans",
+      "aespa"
+    ],
+    "extra": [
+      "Red Velvet",
+      "ITZY",
+      "IVE",
+      "LE SSERAFIM",
+      "i-dle",
+      "2NE1",
+      "MAMAMOO",
+      "Apink",
+      "GFRIEND",
+      "Wonder Girls",
+      "KARA",
+      "T-ara",
+      "f(x)",
+      "4Minute",
+      "EXID",
+      "SISTAR",
+      "miss A",
+      "AOA",
+      "Dreamcatcher",
+      "OH MY GIRL",
+      "WJSN",
+      "IZ*ONE",
+      "STAYC",
+      "Kep1er",
+      "NMIXX",
+      "BABYMONSTER",
+      "ILLIT",
+      "KISS OF LIFE",
+      "fromis_9",
+      "LOONA",
+      "EVERGLOW",
+      "PURPLE KISS",
+      "Weki Meki",
+      "Billlie",
+      "H1-KEY",
+      "tripleS",
+      "Hearts2Hearts"
+    ],
+    "aliases": [
+      [
+        "BLACKPINK",
+        "BP"
+      ],
+      [
+        "Girls' Generation",
+        "SNSD",
+        "So Nyeo Si Dae"
+      ],
+      [
+        "i-dle",
+        "(G)I-DLE"
+      ],
+      [
+        "GFRIEND",
+        "Yeoja Chingu"
+      ],
+      [
+        "Wonder Girls",
+        "WG"
+      ],
+      [
+        "OH MY GIRL",
+        "OMG"
+      ],
+      [
+        "WJSN",
+        "Cosmic Girls"
+      ],
+      [
+        "BABYMONSTER",
+        "Baemon"
+      ],
+      [
+        "KISS OF LIFE",
+        "KIOF"
+      ]
+    ]
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu boy group K-pop.",
+    "en": "Name a K-pop boy group.",
+    "examples": [
+      "BTS",
+      "EXO",
+      "SEVENTEEN",
+      "Stray Kids",
+      "BIGBANG"
+    ],
+    "extra": [
+      "Super Junior",
+      "SHINee",
+      "TXT",
+      "ENHYPEN",
+      "ATEEZ",
+      "NCT",
+      "NCT 127",
+      "NCT DREAM",
+      "NCT WISH",
+      "GOT7",
+      "MONSTA X",
+      "BTOB",
+      "iKON",
+      "WINNER",
+      "TREASURE",
+      "2PM",
+      "2AM",
+      "TVXQ",
+      "INFINITE",
+      "B.A.P",
+      "VIXX",
+      "Block B",
+      "ASTRO",
+      "THE BOYZ",
+      "SF9",
+      "PENTAGON",
+      "P1Harmony",
+      "ZEROBASEONE",
+      "RIIZE",
+      "BOYNEXTDOOR",
+      "TWS",
+      "ONEUS",
+      "CRAVITY",
+      "Wanna One",
+      "X1",
+      "NU'EST",
+      "SECHSKIES",
+      "H.O.T."
+    ],
+    "aliases": [
+      [
+        "BTS",
+        "Bangtan Boys",
+        "Bangtan Sonyeondan"
+      ],
+      [
+        "SEVENTEEN",
+        "SVT"
+      ],
+      [
+        "Stray Kids",
+        "SKZ"
+      ],
+      [
+        "Super Junior",
+        "SuJu"
+      ],
+      [
+        "TXT",
+        "Tomorrow X Together"
+      ],
+      [
+        "TVXQ",
+        "DBSK",
+        "Tohoshinki"
+      ],
+      [
+        "ZEROBASEONE",
+        "ZB1"
+      ],
+      [
+        "BOYNEXTDOOR",
+        "BND"
+      ]
+    ]
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu artis K-pop yang pernah merilis lagu solo.",
+    "en": "Name a K-pop artist who has released a solo song.",
+    "examples": [
+      "IU",
+      "PSY",
+      "Jung Kook",
+      "Jennie",
+      "Lisa"
+    ],
+    "extra": [
+      "Rosé",
+      "Jisoo",
+      "Taeyeon",
+      "G-Dragon",
+      "Taeyang",
+      "Taemin",
+      "BoA",
+      "Sunmi",
+      "Chungha",
+      "HyunA",
+      "Hyolyn",
+      "Ailee",
+      "CL",
+      "Park Bom",
+      "Sandara Park",
+      "Younha",
+      "DAWN",
+      "BIBI",
+      "Hwasa",
+      "Solar",
+      "Moonbyul",
+      "Wheein",
+      "Nayeon",
+      "Jihyo",
+      "Tzuyu",
+      "Jimin",
+      "V",
+      "Jin",
+      "Suga",
+      "RM",
+      "J-Hope",
+      "Baekhyun",
+      "Kai",
+      "D.O.",
+      "Chen",
+      "Suho",
+      "Key",
+      "Onew",
+      "Jonghyun",
+      "Wendy",
+      "Seulgi",
+      "Joy",
+      "Yves",
+      "Chuu",
+      "Jeon Somi",
+      "Jessica",
+      "Yuqi"
+    ],
+    "aliases": [
+      [
+        "IU",
+        "Lee Ji Eun"
+      ],
+      [
+        "PSY",
+        "Park Jae Sang"
+      ],
+      [
+        "Jung Kook",
+        "Jeon Jungkook"
+      ],
+      [
+        "Jennie",
+        "Jennie Kim"
+      ],
+      [
+        "Lisa",
+        "Lalisa Manobal",
+        "Lalisa"
+      ],
+      [
+        "Rosé",
+        "Park Chaeyoung",
+        "Roseanne Park"
+      ],
+      [
+        "Jisoo",
+        "Kim Jisoo"
+      ],
+      [
+        "Taeyeon",
+        "Kim Taeyeon"
+      ],
+      [
+        "G-Dragon",
+        "GD",
+        "Kwon Jiyong"
+      ],
+      [
+        "Taeyang",
+        "Dong Youngbae"
+      ],
+      [
+        "Taemin",
+        "Lee Taemin"
+      ],
+      [
+        "BoA",
+        "Kwon Boa"
+      ],
+      [
+        "Sunmi",
+        "Lee Sunmi"
+      ],
+      [
+        "Chungha",
+        "Kim Chungha"
+      ],
+      [
+        "HyunA",
+        "Kim Hyuna"
+      ],
+      [
+        "Hyolyn",
+        "Hyorin",
+        "Kim Hyojung"
+      ],
+      [
+        "Ailee",
+        "Amy Lee"
+      ],
+      [
+        "CL",
+        "Lee Chaerin"
+      ],
+      [
+        "Park Bom",
+        "Bom"
+      ],
+      [
+        "Sandara Park",
+        "Dara"
+      ],
+      [
+        "DAWN",
+        "Kim Hyojong"
+      ],
+      [
+        "BIBI",
+        "Kim Hyungseo"
+      ],
+      [
+        "Hwasa",
+        "Ahn Hyejin"
+      ],
+      [
+        "Solar",
+        "Kim Yongsun"
+      ],
+      [
+        "Moonbyul",
+        "Moon Byulyi"
+      ],
+      [
+        "Wheein",
+        "Jung Wheein"
+      ],
+      [
+        "Nayeon",
+        "Im Nayeon"
+      ],
+      [
+        "Jihyo",
+        "Park Jihyo"
+      ],
+      [
+        "Tzuyu",
+        "Chou Tzuyu"
+      ],
+      [
+        "Jimin",
+        "Park Jimin"
+      ],
+      [
+        "V",
+        "Kim Taehyung"
+      ],
+      [
+        "Jin",
+        "Kim Seokjin"
+      ],
+      [
+        "Suga",
+        "Agust D",
+        "Min Yoongi"
+      ],
+      [
+        "RM",
+        "Kim Namjoon"
+      ],
+      [
+        "J-Hope",
+        "Jung Hoseok"
+      ],
+      [
+        "Baekhyun",
+        "Byun Baekhyun"
+      ],
+      [
+        "Kai",
+        "Kim Jongin"
+      ],
+      [
+        "D.O.",
+        "Doh Kyungsoo"
+      ],
+      [
+        "Chen",
+        "Kim Jongdae"
+      ],
+      [
+        "Suho",
+        "Kim Junmyeon"
+      ],
+      [
+        "Key",
+        "Kim Kibum"
+      ],
+      [
+        "Onew",
+        "Lee Jinki"
+      ],
+      [
+        "Jonghyun",
+        "Kim Jonghyun"
+      ],
+      [
+        "Wendy",
+        "Son Seungwan"
+      ],
+      [
+        "Seulgi",
+        "Kang Seulgi"
+      ],
+      [
+        "Joy",
+        "Park Sooyoung"
+      ],
+      [
+        "Yves",
+        "Ha Sooyoung"
+      ],
+      [
+        "Chuu",
+        "Kim Jiwoo"
+      ],
+      [
+        "Jeon Somi",
+        "Somi"
+      ],
+      [
+        "Jessica",
+        "Jessica Jung"
+      ],
+      [
+        "Yuqi",
+        "Song Yuqi"
+      ]
+    ]
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu judul lagu yang dirilis grup K-pop.",
+    "en": "Name a song released by a K-pop group.",
+    "examples": [
+      "Dynamite",
+      "DDU-DU DDU-DU",
+      "What Is Love?",
+      "Super Shy",
+      "God's Menu"
+    ],
+    "extra": [
+      "Butter",
+      "Spring Day",
+      "DNA",
+      "Fake Love",
+      "Boy With Luv",
+      "Kill This Love",
+      "How You Like That",
+      "Pink Venom",
+      "Shut Down",
+      "As If It's Your Last",
+      "Boombayah",
+      "Whistle",
+      "Playing With Fire",
+      "Lovesick Girls",
+      "Feel Special",
+      "Fancy",
+      "TT",
+      "Cheer Up",
+      "Likey",
+      "The Feels",
+      "I Can't Stop Me",
+      "Alcohol-Free",
+      "Gee",
+      "Into the New World",
+      "I Got a Boy",
+      "The Boys",
+      "Lion Heart",
+      "Growl",
+      "Love Shot",
+      "Call Me Baby",
+      "Ko Ko Bop",
+      "Monster",
+      "Very Nice",
+      "Super",
+      "Hot",
+      "Don't Wanna Cry",
+      "Pretty U",
+      "Maniac",
+      "Thunderous",
+      "S-Class",
+      "Back Door",
+      "Hype Boy",
+      "Ditto",
+      "Attention",
+      "OMG",
+      "Love Dive",
+      "After Like",
+      "Eleven",
+      "I Am",
+      "Next Level",
+      "Savage",
+      "Drama",
+      "Supernova",
+      "Antifragile",
+      "Fearless",
+      "Perfect Night",
+      "Wannabe",
+      "Dalla Dalla",
+      "I Am The Best",
+      "Fantastic Baby",
+      "Bang Bang Bang",
+      "Haru Haru",
+      "Ring Ding Dong",
+      "Replay",
+      "Lucifer",
+      "Sorry Sorry",
+      "Mr. Simple",
+      "Red Flavor",
+      "Psycho",
+      "Bad Boy",
+      "Peek-A-Boo",
+      "Tomboy",
+      "Queencard",
+      "Good Boy Gone Bad",
+      "Blue Hour",
+      "Polaroid Love",
+      "Drunk-Dazed",
+      "Bouncy",
+      "Wonderland"
+    ],
+    "aliases": [
+      [
+        "How You Like That",
+        "HYLT"
+      ],
+      [
+        "Very Nice",
+        "Aju Nice"
+      ],
+      [
+        "Super",
+        "Sonogong"
+      ]
+    ]
+  },
+  {
+    "topic": "kpop",
+    "id": "Sebut satu lagu solo yang dirilis artis K-pop.",
+    "en": "Name a solo song released by a K-pop artist.",
+    "examples": [
+      "Gangnam Style",
+      "Solo",
+      "Seven",
+      "Flower",
+      "Money"
+    ],
+    "extra": [
+      "APT.",
+      "On The Ground",
+      "Gone",
+      "Mantra",
+      "You & Me",
+      "Like Jennie",
+      "Lalisa",
+      "Rockstar",
+      "New Woman",
+      "All Eyes On Me",
+      "Earthquake",
+      "Standing Next to You",
+      "3D",
+      "Like Crazy",
+      "Who",
+      "Set Me Free Pt.2",
+      "Slow Dancing",
+      "Love Me Again",
+      "The Astronaut",
+      "Daechwita",
+      "Haegeum",
+      "Wild Flower",
+      "Come Back to Me",
+      "Arson",
+      "Chicken Noodle Soup",
+      "Good Day",
+      "Palette",
+      "Blueming",
+      "Celebrity",
+      "Eight",
+      "Love Wins All",
+      "Crooked",
+      "Untitled 2014",
+      "Heartbreaker",
+      "Eyes Nose Lips",
+      "Ringa Linga",
+      "Move",
+      "Criminal",
+      "Advice",
+      "Guilty",
+      "Gashina",
+      "Heroine",
+      "Siren",
+      "Gotta Go",
+      "Snapping",
+      "Bubble Pop",
+      "Maria",
+      "Twit",
+      "Pop!",
+      "ABCD",
+      "Killin' Me Good",
+      "I",
+      "Fine",
+      "INVU",
+      "Weekend",
+      "Candy",
+      "UN Village",
+      "Mmmh",
+      "Rover",
+      "Hello Bitches",
+      "Spicy",
+      "Gentleman",
+      "Daddy",
+      "That That",
+      "Birthday",
+      "Dumb Dumb",
+      "Fast Forward"
+    ],
+    "aliases": [
+      [
+        "Good Day",
+        "Good Day IU"
+      ],
+      [
+        "Eyes Nose Lips",
+        "Eyes Nose and Lips"
+      ],
+      [
+        "I",
+        "I Taeyeon"
+      ],
+      [
+        "Fine",
+        "Fine Taeyeon"
+      ],
+      [
+        "Candy",
+        "Candy Baekhyun"
+      ],
+      [
+        "Spicy",
+        "Spicy CL"
+      ],
+      [
+        "Birthday",
+        "Birthday Somi"
+      ]
+    ]
+  }
+]

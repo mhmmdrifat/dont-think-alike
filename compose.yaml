@@ -1,0 +1,15 @@
+name: dont-think-alike
+services:
+  game:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    ports:
+      - "127.0.0.1:${GAME_PORT:-3141}:3000"
+    environment:
+      ENABLE_AI: "false"
+      ENABLE_DEVICE_AI: "false"
