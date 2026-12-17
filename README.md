@@ -2,7 +2,9 @@
 
 **Beda itu menang.** Think of something you’d find in a fridge. If two friends answer *telur* and *egg*, they both get zero. If you’re the only one who says *tempe*, you score.
 
-[Download the offline demo](https://github.com/mhmmdrifat/dont-think-alike/raw/refs/heads/main/play.html) · [Run multiplayer](#run-multiplayer) · [Host your own game](VPS.md)
+[Download the game (ZIP)](https://github.com/mhmmdrifat/dont-think-alike/archive/refs/heads/main.zip) · [Run multiplayer](#run-multiplayer) · [Host your own game](VPS.md)
+
+For a quick game, unzip the download and open `play.html` in your browser. Pass one device around. No installation or internet connection is needed after downloading.
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="30%" alt="Indonesian and English start screen with two jellyfish beneath a lighthouse">
@@ -16,7 +18,7 @@
 | --- | --- | --- |
 | Multiplayer | 2–10 | Create a room and share its QR code or four-letter code. Everyone plays on their own device. |
 | Pass and play | 2–10 | Choose **Main bergantian · 1 HP** or **Pass & play · one phone**. Once the cards load, you can play offline until you refresh. |
-| Offline demo | 2–6 | Save [play.html](play.html) and open it in a browser. This smaller English edition runs entirely on one device and uses simple matching. |
+| Offline demo | 2–6 | Open [play.html](play.html) from the extracted folder. This smaller English edition uses simple matching. |
 
 The full game has **146 questions in Indonesian and English** across daily life, trivia, geography and K-pop. Pick a topic and a sea creature. Each round gives you ten seconds to type an answer. Everyone sees the answers together at the reveal. After five rounds, the highest score wins.
 
